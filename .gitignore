@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Mac
+.DS_Store
+
+# Android build files
+.gradle/
+**/build/
+
+# IDE
+.idea/
+.vscode/
+
+# Python cache
+.pytest_cache/

@@ -1,0 +1,6032 @@
+{
+  "best_model": "Random Forest Regressor",
+  "features": [
+    "crop",
+    "state",
+    "district",
+    "season",
+    "year",
+    "rainfall_mm"
+  ],
+  "target": "yield_tonnes_per_ha",
+  "unit_target": "tonnes/hectare",
+  "unsupported_features_note": "Temperature, soil type, and fertilizer quantity are not present in the public Government of India crop production and IMD rainfall datasets, so they are not requested or fabricated.",
+  "states": [
+    "Karnataka",
+    "Andaman and Nicobar Islands",
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
+    "Bihar",
+    "Chandigarh",
+    "Chhattisgarh",
+    "Dadra and Nagar Haveli",
+    "Daman and Diu",
+    "Delhi",
+    "Goa",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "Jharkhand",
+    "Kerala",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Odisha",
+    "Puducherry",
+    "Punjab",
+    "Rajasthan",
+    "Sikkim",
+    "Tamil Nadu",
+    "Telangana",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+  ],
+  "districts_by_state": {
+    "Andaman and Nicobar Islands": [
+      "ANDAMAN AND NICOBAR ISLANDS",
+      "NICOBARS",
+      "NORTH AND MIDDLE ANDAMAN",
+      "SOUTH ANDAMANS"
+    ],
+    "Andhra Pradesh": [
+      "ADILABAD",
+      "ANANTAPUR",
+      "CHITTOOR",
+      "EAST GODAVARI",
+      "GUNTUR",
+      "HYDERABAD",
+      "KADAPA",
+      "KARIMNAGAR",
+      "KHAMMAM",
+      "KRISHNA",
+      "KURNOOL",
+      "MAHBUBNAGAR",
+      "MEDAK",
+      "NALGONDA",
+      "NIZAMABAD",
+      "PRAKASAM",
+      "RANGAREDDI",
+      "SPSR NELLORE",
+      "SRIKAKULAM",
+      "VISAKHAPATANAM",
+      "VIZIANAGARAM",
+      "WARANGAL",
+      "WEST GODAVARI"
+    ],
+    "Arunachal Pradesh": [
+      "ANJAW",
+      "CHANGLANG",
+      "DIBANG VALLEY",
+      "EAST KAMENG",
+      "EAST SIANG",
+      "KURUNG KUMEY",
+      "LOHIT",
+      "LONGDING",
+      "LOWER DIBANG VALLEY",
+      "LOWER SUBANSIRI",
+      "NAMSAI",
+      "PAPUM PARE",
+      "TAWANG",
+      "TIRAP",
+      "UPPER SIANG",
+      "UPPER SUBANSIRI",
+      "WEST KAMENG",
+      "WEST SIANG"
+    ],
+    "Assam": [
+      "BAKSA",
+      "BARPETA",
+      "BONGAIGAON",
+      "CACHAR",
+      "CHIRANG",
+      "DARRANG",
+      "DHEMAJI",
+      "DHUBRI",
+      "DIBRUGARH",
+      "DIMA HASAO",
+      "GOALPARA",
+      "GOLAGHAT",
+      "HAILAKANDI",
+      "JORHAT",
+      "KAMRUP",
+      "KAMRUP METRO",
+      "KARBI ANGLONG",
+      "KARIMGANJ",
+      "KOKRAJHAR",
+      "LAKHIMPUR",
+      "MARIGAON",
+      "NAGAON",
+      "NALBARI",
+      "SIVASAGAR",
+      "SONITPUR",
+      "TINSUKIA",
+      "UDALGURI"
+    ],
+    "Bihar": [
+      "ARARIA",
+      "ARWAL",
+      "AURANGABAD",
+      "BANKA",
+      "BEGUSARAI",
+      "BHAGALPUR",
+      "BHOJPUR",
+      "BOKARO",
+      "BUXAR",
+      "CHATRA",
+      "DARBHANGA",
+      "DEOGHAR",
+      "DHANBAD",
+      "DUMKA",
+      "EAST SINGHBUM",
+      "GARHWA",
+      "GAYA",
+      "GIRIDIH",
+      "GODDA",
+      "GOPALGANJ",
+      "GUMLA",
+      "HAZARIBAGH",
+      "JAMUI",
+      "JEHANABAD",
+      "KAIMUR (BHABUA)",
+      "KATIHAR",
+      "KHAGARIA",
+      "KISHANGANJ",
+      "KODERMA",
+      "LAKHISARAI",
+      "LOHARDAGA",
+      "MADHEPURA",
+      "MADHUBANI",
+      "MUNGER",
+      "MUZAFFARPUR",
+      "NALANDA",
+      "NAWADA",
+      "PAKUR",
+      "PALAMU",
+      "PASHCHIM CHAMPARAN",
+      "PATNA",
+      "PURBI CHAMPARAN",
+      "PURNIA",
+      "RANCHI",
+      "ROHTAS",
+      "SAHARSA",
+      "SAHEBGANJ",
+      "SAMASTIPUR",
+      "SARAN",
+      "SHEIKHPURA",
+      "SHEOHAR",
+      "SITAMARHI",
+      "SIWAN",
+      "SUPAUL",
+      "VAISHALI",
+      "WEST SINGHBHUM"
+    ],
+    "Chandigarh": [
+      "CHANDIGARH"
+    ],
+    "Chhattisgarh": [
+      "BALOD",
+      "BALODA BAZAR",
+      "BALRAMPUR",
+      "BASTAR",
+      "BEMETARA",
+      "BIJAPUR",
+      "BILASPUR",
+      "DANTEWADA",
+      "DHAMTARI",
+      "DURG",
+      "GARIYABAND",
+      "JANJGIR-CHAMPA",
+      "JASHPUR",
+      "KABIRDHAM",
+      "KANKER",
+      "KONDAGAON",
+      "KORBA",
+      "KOREA",
+      "MAHASAMUND",
+      "MUNGELI",
+      "NARAYANPUR",
+      "RAIGARH",
+      "RAIPUR",
+      "RAJNANDGAON",
+      "SUKMA",
+      "SURAJPUR",
+      "SURGUJA"
+    ],
+    "Dadra and Nagar Haveli": [
+      "DADRA AND NAGAR HAVELI"
+    ],
+    "Daman and Diu": [
+      "DAMAN",
+      "DAMAN AND DIU",
+      "DIU"
+    ],
+    "Delhi": [
+      "DELHI",
+      "DELHI_TOTAL"
+    ],
+    "Goa": [
+      "GOA",
+      "NORTH GOA",
+      "SOUTH GOA"
+    ],
+    "Gujarat": [
+      "AHMADABAD",
+      "AMRELI",
+      "ANAND",
+      "ARAVALLI",
+      "BANAS KANTHA",
+      "BHARUCH",
+      "BHAVNAGAR",
+      "BOTAD",
+      "CHHOTAUDEPUR",
+      "DANG",
+      "DEVBHUMI DWARKA",
+      "DOHAD",
+      "GANDHINAGAR",
+      "GIR SOMNATH",
+      "JAMNAGAR",
+      "JUNAGADH",
+      "KACHCHH",
+      "KHEDA",
+      "MAHESANA",
+      "MAHISAGAR",
+      "MORBI",
+      "NARMADA",
+      "NAVSARI",
+      "PANCH MAHALS",
+      "PATAN",
+      "PORBANDAR",
+      "RAJKOT",
+      "SABAR KANTHA",
+      "SURAT",
+      "SURENDRANAGAR",
+      "TAPI",
+      "VADODARA",
+      "VALSAD"
+    ],
+    "Haryana": [
+      "AMBALA",
+      "BHIWANI",
+      "CHARKI DADRI",
+      "FARIDABAD",
+      "FATEHABAD",
+      "GURGAON",
+      "HISAR",
+      "JHAJJAR",
+      "JIND",
+      "KAITHAL",
+      "KARNAL",
+      "KURUKSHETRA",
+      "MAHENDRAGARH",
+      "MEWAT",
+      "PALWAL",
+      "PANCHKULA",
+      "PANIPAT",
+      "REWARI",
+      "ROHTAK",
+      "SIRSA",
+      "SONIPAT",
+      "YAMUNANAGAR"
+    ],
+    "Himachal Pradesh": [
+      "BILASPUR",
+      "CHAMBA",
+      "HAMIRPUR",
+      "KANGRA",
+      "KINNAUR",
+      "KULLU",
+      "LAHUL AND SPITI",
+      "MANDI",
+      "SHIMLA",
+      "SIRMAUR",
+      "SOLAN",
+      "UNA"
+    ],
+    "Jammu and Kashmir": [
+      "ANANTNAG",
+      "BADGAM",
+      "BANDIPORA",
+      "BARAMULLA",
+      "DODA",
+      "GANDERBAL",
+      "JAMMU",
+      "KARGIL",
+      "KATHUA",
+      "KISHTWAR",
+      "KULGAM",
+      "KUPWARA",
+      "LEH LADAKH",
+      "POONCH",
+      "PULWAMA",
+      "RAJAURI",
+      "RAMBAN",
+      "REASI",
+      "SAMBA",
+      "SHOPIAN",
+      "SRINAGAR",
+      "UDHAMPUR"
+    ],
+    "Jharkhand": [
+      "BOKARO",
+      "CHATRA",
+      "DEOGHAR",
+      "DHANBAD",
+      "DUMKA",
+      "EAST SINGHBUM",
+      "GARHWA",
+      "GIRIDIH",
+      "GODDA",
+      "GUMLA",
+      "HAZARIBAGH",
+      "JAMTARA",
+      "KHUNTI",
+      "KODERMA",
+      "LATEHAR",
+      "LOHARDAGA",
+      "PAKUR",
+      "PALAMU",
+      "RAMGARH",
+      "RANCHI",
+      "SAHEBGANJ",
+      "SARAIKELA KHARSAWAN",
+      "SIMDEGA",
+      "WEST SINGHBHUM"
+    ],
+    "Karnataka": [
+      "BAGALKOTE",
+      "BALLARI",
+      "BELAGAVI",
+      "BENGALURU RURAL",
+      "BENGALURU URBAN",
+      "BIDAR",
+      "CHAMARAJANAGARA",
+      "CHIKKABALLAPURA",
+      "CHIKKAMAGALURU",
+      "CHITRADURGA",
+      "DAKSHINA KANNADA",
+      "DAVANGERE",
+      "DHARWAD",
+      "GADAG",
+      "HASSAN",
+      "HAVERI",
+      "KALABURAGI",
+      "KODAGU",
+      "KOLAR",
+      "KOPPAL",
+      "MANDYA",
+      "MYSURU",
+      "RAICHUR",
+      "RAMANAGARA",
+      "SHIVAMOGGA",
+      "TUMAKURU",
+      "UDUPI",
+      "UTTARA KANNADA",
+      "VIJAYAPURA",
+      "YADAGIRI"
+    ],
+    "Kerala": [
+      "ALAPPUZHA",
+      "ERNAKULAM",
+      "IDUKKI",
+      "KANNUR",
+      "KASARAGOD",
+      "KOLLAM",
+      "KOTTAYAM",
+      "KOZHIKODE",
+      "MALAPPURAM",
+      "PALAKKAD",
+      "PATHANAMTHITTA",
+      "THIRUVANANTHAPURAM",
+      "THRISSUR",
+      "WAYANAD"
+    ],
+    "Madhya Pradesh": [
+      "AGAR MALWA",
+      "ALIRAJPUR",
+      "ANUPPUR",
+      "ASHOKNAGAR",
+      "BALAGHAT",
+      "BARWANI",
+      "BASTAR",
+      "BETUL",
+      "BHIND",
+      "BHOPAL",
+      "BILASPUR",
+      "BURHANPUR",
+      "CHHATARPUR",
+      "CHHINDWARA",
+      "DAMOH",
+      "DANTEWADA",
+      "DATIA",
+      "DEWAS",
+      "DHAMTARI",
+      "DHAR",
+      "DINDORI",
+      "DURG",
+      "GUNA",
+      "GWALIOR",
+      "HARDA",
+      "HOSHANGABAD",
+      "INDORE",
+      "JABALPUR",
+      "JANJGIR-CHAMPA",
+      "JASHPUR",
+      "JHABUA",
+      "KABIRDHAM",
+      "KANKER",
+      "KATNI",
+      "KHANDWA",
+      "KHARGONE",
+      "KORBA",
+      "KOREA",
+      "MAHASAMUND",
+      "MANDLA",
+      "MANDSAUR",
+      "MORENA",
+      "NARSINGHPUR",
+      "NEEMUCH",
+      "PANNA",
+      "RAIPUR",
+      "RAISEN",
+      "RAJGARH",
+      "RAJNANDGAON",
+      "RATLAM",
+      "REWA",
+      "SAGAR",
+      "SATNA",
+      "SEHORE",
+      "SEONI",
+      "SHAHDOL",
+      "SHAJAPUR",
+      "SHEOPUR",
+      "SHIVPURI",
+      "SIDHI",
+      "SINGRAULI",
+      "SURGUJA",
+      "TIKAMGARH",
+      "UJJAIN",
+      "UMARIA",
+      "VIDISHA"
+    ],
+    "Maharashtra": [
+      "AHMEDNAGAR",
+      "AKOLA",
+      "AMRAVATI",
+      "AURANGABAD",
+      "BEED",
+      "BHANDARA",
+      "BULDHANA",
+      "CHANDRAPUR",
+      "DHULE",
+      "GADCHIROLI",
+      "GONDIA",
+      "HINGOLI",
+      "JALGAON",
+      "JALNA",
+      "KOLHAPUR",
+      "LATUR",
+      "MUMBAI",
+      "NAGPUR",
+      "NANDED",
+      "NANDURBAR",
+      "NASHIK",
+      "OSMANABAD",
+      "PALGHAR",
+      "PARBHANI",
+      "PUNE",
+      "RAIGAD",
+      "RATNAGIRI",
+      "SANGLI",
+      "SATARA",
+      "SINDHUDURG",
+      "SOLAPUR",
+      "THANE",
+      "WARDHA",
+      "WASHIM",
+      "YAVATMAL"
+    ],
+    "Manipur": [
+      "BISHNUPUR",
+      "CHANDEL",
+      "CHURACHANDPUR",
+      "IMPHAL EAST",
+      "IMPHAL WEST",
+      "SENAPATI",
+      "TAMENGLONG",
+      "THOUBAL",
+      "UKHRUL"
+    ],
+    "Meghalaya": [
+      "EAST GARO HILLS",
+      "EAST JAINTIA HILLS",
+      "EAST KHASI HILLS",
+      "NORTH GARO HILLS",
+      "RI BHOI",
+      "SOUTH GARO HILLS",
+      "SOUTH WEST GARO HILLS",
+      "SOUTH WEST KHASI HILLS",
+      "WEST GARO HILLS",
+      "WEST JAINTIA HILLS",
+      "WEST KHASI HILLS"
+    ],
+    "Mizoram": [
+      "AIZAWL",
+      "CHAMPHAI",
+      "KOLASIB",
+      "LAWNGTLAI",
+      "LUNGLEI",
+      "MAMIT",
+      "SAIHA",
+      "SERCHHIP"
+    ],
+    "Nagaland": [
+      "DIMAPUR",
+      "KIPHIRE",
+      "KOHIMA",
+      "LONGLENG",
+      "MOKOKCHUNG",
+      "MON",
+      "PEREN",
+      "PHEK",
+      "TUENSANG",
+      "WOKHA",
+      "ZUNHEBOTO"
+    ],
+    "Odisha": [
+      "ANUGUL",
+      "BALANGIR",
+      "BALESHWAR",
+      "BARGARH",
+      "BHADRAK",
+      "BOUDH",
+      "CUTTACK",
+      "DEOGARH",
+      "DHENKANAL",
+      "GAJAPATI",
+      "GANJAM",
+      "JAGATSINGHAPUR",
+      "JAJAPUR",
+      "JHARSUGUDA",
+      "KALAHANDI",
+      "KANDHAMAL",
+      "KENDRAPARA",
+      "KENDUJHAR",
+      "KHORDHA",
+      "KORAPUT",
+      "MALKANGIRI",
+      "MAYURBHANJ",
+      "NABARANGPUR",
+      "NAYAGARH",
+      "NUAPADA",
+      "PURI",
+      "RAYAGADA",
+      "SAMBALPUR",
+      "SONEPUR",
+      "SUNDARGARH"
+    ],
+    "Puducherry": [
+      "KARAIKAL",
+      "MAHE",
+      "PONDICHERRY",
+      "YANAM"
+    ],
+    "Punjab": [
+      "AMRITSAR",
+      "BARNALA",
+      "BATHINDA",
+      "FARIDKOT",
+      "FATEHGARH SAHIB",
+      "FAZILKA",
+      "FIROZEPUR",
+      "GURDASPUR",
+      "HOSHIARPUR",
+      "JALANDHAR",
+      "KAPURTHALA",
+      "LUDHIANA",
+      "MANSA",
+      "MOGA",
+      "MUKTSAR",
+      "NAWANSHAHR",
+      "PATHANKOT",
+      "PATIALA",
+      "RUPNAGAR",
+      "S",
+      "SANGRUR",
+      "TARN TARAN"
+    ],
+    "Rajasthan": [
+      "AJMER",
+      "ALWAR",
+      "BANSWARA",
+      "BARAN",
+      "BARMER",
+      "BHARATPUR",
+      "BHILWARA",
+      "BIKANER",
+      "BUNDI",
+      "CHITTORGARH",
+      "CHURU",
+      "DAUSA",
+      "DHOLPUR",
+      "DUNGARPUR",
+      "GANGANAGAR",
+      "HANUMANGARH",
+      "JAIPUR",
+      "JAISALMER",
+      "JALORE",
+      "JHALAWAR",
+      "JHUNJHUNU",
+      "JODHPUR",
+      "KARAULI",
+      "KOTA",
+      "NAGAUR",
+      "PALI",
+      "PRATAPGARH",
+      "RAJSAMAND",
+      "SAWAI MADHOPUR",
+      "SIKAR",
+      "SIROHI",
+      "TONK",
+      "UDAIPUR"
+    ],
+    "Sikkim": [
+      "EAST DISTRICT",
+      "NORTH DISTRICT",
+      "SOUTH DISTRICT",
+      "WEST DISTRICT"
+    ],
+    "Tamil Nadu": [
+      "ARIYALUR",
+      "COIMBATORE",
+      "CUDDALORE",
+      "DHARMAPURI",
+      "DINDIGUL",
+      "ERODE",
+      "KANCHIPURAM",
+      "KANNIYAKUMARI",
+      "KARUR",
+      "KRISHNAGIRI",
+      "MADURAI",
+      "NAGAPATTINAM",
+      "NAMAKKAL",
+      "PERAMBALUR",
+      "PUDUKKOTTAI",
+      "RAMANATHAPURAM",
+      "SALEM",
+      "SIVAGANGA",
+      "THANJAVUR",
+      "THE NILGIRIS",
+      "THENI",
+      "THIRUVALLUR",
+      "THIRUVARUR",
+      "THOOTHUKUDI",
+      "TIRUCHIRAPPALLI",
+      "TIRUNELVELI",
+      "TIRUPPUR",
+      "TIRUVANNAMALAI",
+      "VELLORE",
+      "VILLUPURAM",
+      "VIRUDHUNAGAR"
+    ],
+    "Telangana": [
+      "ADILABAD",
+      "KARIMNAGAR",
+      "KHAMMAM",
+      "MAHBUBNAGAR",
+      "MEDAK",
+      "NALGONDA",
+      "NIZAMABAD",
+      "RANGAREDDI",
+      "WARANGAL"
+    ],
+    "Tripura": [
+      "DHALAI",
+      "GOMATI",
+      "KHOWAI",
+      "NORTH TRIPURA",
+      "SEPAHIJALA",
+      "SOUTH TRIPURA",
+      "UNAKOTI",
+      "WEST TRIPURA"
+    ],
+    "Uttar Pradesh": [
+      "AGRA",
+      "ALIGARH",
+      "ALLAHABAD",
+      "ALMORA",
+      "AMBEDKAR NAGAR",
+      "AMETHI",
+      "AMROHA",
+      "AURAIYA",
+      "AZAMGARH",
+      "BAGESHWAR",
+      "BAGHPAT",
+      "BAHRAICH",
+      "BALLIA",
+      "BALRAMPUR",
+      "BANDA",
+      "BARABANKI",
+      "BAREILLY",
+      "BASTI",
+      "BIJNOR",
+      "BUDAUN",
+      "BULANDSHAHR",
+      "CHAMOLI",
+      "CHAMPAWAT",
+      "CHANDAULI",
+      "CHITRAKOOT",
+      "DEHRADUN",
+      "DEORIA",
+      "ETAH",
+      "ETAWAH",
+      "FAIZABAD",
+      "FARRUKHABAD",
+      "FATEHPUR",
+      "FIROZABAD",
+      "GAUTAM BUDDHA NAGAR",
+      "GHAZIABAD",
+      "GHAZIPUR",
+      "GONDA",
+      "GORAKHPUR",
+      "HAMIRPUR",
+      "HAPUR",
+      "HARDOI",
+      "HARIDWAR",
+      "HATHRAS",
+      "JALAUN",
+      "JAUNPUR",
+      "JHANSI",
+      "KANNAUJ",
+      "KANPUR DEHAT",
+      "KANPUR NAGAR",
+      "KASGANJ",
+      "KAUSHAMBI",
+      "KHERI",
+      "KUSHI NAGAR",
+      "LALITPUR",
+      "LUCKNOW",
+      "MAHARAJGANJ",
+      "MAHOBA",
+      "MAINPURI",
+      "MATHURA",
+      "MAU",
+      "MEERUT",
+      "MIRZAPUR",
+      "MORADABAD",
+      "MUZAFFARNAGAR",
+      "NAINITAL",
+      "PAURI GARHWAL",
+      "PILIBHIT",
+      "PITHORAGARH",
+      "PRATAPGARH",
+      "RAE BARELI",
+      "RAMPUR",
+      "RUDRA PRAYAG",
+      "SAHARANPUR",
+      "SAMBHAL",
+      "SANT KABEER NAGAR",
+      "SANT RAVIDAS NAGAR",
+      "SHAHJAHANPUR",
+      "SHAMLI",
+      "SHRAVASTI",
+      "SIDDHARTH NAGAR",
+      "SITAPUR",
+      "SONBHADRA",
+      "SULTANPUR",
+      "TEHRI GARHWAL",
+      "UDAM SINGH NAGAR",
+      "UNNAO",
+      "UTTAR KASHI",
+      "VARANASI"
+    ],
+    "Uttarakhand": [
+      "ALMORA",
+      "BAGESHWAR",
+      "CHAMOLI",
+      "CHAMPAWAT",
+      "DEHRADUN",
+      "HARIDWAR",
+      "NAINITAL",
+      "PAURI GARHWAL",
+      "PITHORAGARH",
+      "RUDRA PRAYAG",
+      "TEHRI GARHWAL",
+      "UDAM SINGH NAGAR",
+      "UTTAR KASHI"
+    ],
+    "West Bengal": [
+      "24 PARAGANAS NORTH",
+      "24 PARAGANAS SOUTH",
+      "BANKURA",
+      "BIRBHUM",
+      "COOCHBEHAR",
+      "DARJEELING",
+      "DINAJPUR DAKSHIN",
+      "DINAJPUR UTTAR",
+      "HOOGHLY",
+      "HOWRAH",
+      "JALPAIGURI",
+      "MALDAH",
+      "MEDINIPUR EAST",
+      "MEDINIPUR WEST",
+      "MURSHIDABAD",
+      "NADIA",
+      "PURBA BARDHAMAN",
+      "PURULIA"
+    ]
+  },
+  "crops": [
+    "Rice",
+    "Wheat",
+    "Maize",
+    "Ragi",
+    "Jowar",
+    "Sugarcane",
+    "Cotton(lint)",
+    "Groundnut",
+    "Arhar/Tur",
+    "Gram",
+    "Arecanut",
+    "Bajra",
+    "Banana",
+    "Barley",
+    "Black pepper",
+    "Cardamom",
+    "Cashewnut",
+    "Castor seed",
+    "Coriander",
+    "Cowpea(Lobia)",
+    "Dry Ginger",
+    "Dry chillies",
+    "Garlic",
+    "Ginger",
+    "Guar seed",
+    "Horse-gram",
+    "Jute",
+    "Khesari",
+    "Linseed",
+    "Masoor",
+    "Mesta",
+    "Moong(Green Gram)",
+    "Moth",
+    "Niger seed",
+    "Oilseeds total",
+    "Onion",
+    "Other Cereals",
+    "Other Kharif pulses",
+    "Other Rabi pulses",
+    "Peas & beans (Pulses)",
+    "Potato",
+    "Rapeseed &Mustard",
+    "Safflower",
+    "Sannhamp",
+    "Sesamum",
+    "Small millets",
+    "Soyabean",
+    "Sunflower",
+    "Sweet potato",
+    "Tapioca",
+    "Tobacco",
+    "Turmeric",
+    "Urad",
+    "other oilseeds"
+  ],
+  "priority_crops": [
+    "Rice",
+    "Wheat",
+    "Maize",
+    "Ragi",
+    "Jowar",
+    "Sugarcane",
+    "Cotton(lint)",
+    "Groundnut",
+    "Arhar/Tur",
+    "Gram"
+  ],
+  "seasons": [
+    "Autumn",
+    "Kharif",
+    "Rabi",
+    "Summer",
+    "Whole Year",
+    "Winter"
+  ],
+  "seasons_by_crop": {
+    "Arecanut": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year"
+    ],
+    "Arhar/Tur": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Bajra": [
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year"
+    ],
+    "Banana": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Barley": [
+      "Kharif",
+      "Rabi",
+      "Whole Year"
+    ],
+    "Black pepper": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year"
+    ],
+    "Cardamom": [
+      "Kharif",
+      "Whole Year"
+    ],
+    "Cashewnut": [
+      "Kharif",
+      "Rabi",
+      "Whole Year"
+    ],
+    "Castor seed": [
+      "Kharif",
+      "Rabi",
+      "Whole Year"
+    ],
+    "Coriander": [
+      "Kharif",
+      "Rabi",
+      "Whole Year",
+      "Winter"
+    ],
+    "Cotton(lint)": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Cowpea(Lobia)": [
+      "Kharif",
+      "Rabi",
+      "Summer"
+    ],
+    "Dry Ginger": [
+      "Rabi",
+      "Summer"
+    ],
+    "Dry chillies": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Garlic": [
+      "Kharif",
+      "Rabi",
+      "Whole Year"
+    ],
+    "Ginger": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Gram": [
+      "Kharif",
+      "Rabi",
+      "Whole Year",
+      "Winter"
+    ],
+    "Groundnut": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Guar seed": [
+      "Kharif",
+      "Whole Year"
+    ],
+    "Horse-gram": [
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Jowar": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year"
+    ],
+    "Jute": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer"
+    ],
+    "Khesari": [
+      "Kharif",
+      "Rabi",
+      "Whole Year"
+    ],
+    "Linseed": [
+      "Kharif",
+      "Rabi",
+      "Whole Year"
+    ],
+    "Maize": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Masoor": [
+      "Kharif",
+      "Rabi",
+      "Whole Year"
+    ],
+    "Mesta": [
+      "Kharif",
+      "Rabi",
+      "Whole Year"
+    ],
+    "Moong(Green Gram)": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Moth": [
+      "Kharif",
+      "Rabi",
+      "Whole Year"
+    ],
+    "Niger seed": [
+      "Kharif",
+      "Rabi",
+      "Whole Year",
+      "Winter"
+    ],
+    "Oilseeds total": [
+      "Kharif",
+      "Rabi",
+      "Whole Year"
+    ],
+    "Onion": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Other Cereals": [
+      "Kharif",
+      "Rabi"
+    ],
+    "Other Kharif pulses": [
+      "Kharif",
+      "Rabi"
+    ],
+    "Other Rabi pulses": [
+      "Rabi",
+      "Summer"
+    ],
+    "Peas & beans (Pulses)": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Potato": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Ragi": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Rapeseed &Mustard": [
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Rice": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Safflower": [
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year"
+    ],
+    "Sannhamp": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Whole Year",
+      "Winter"
+    ],
+    "Sesamum": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Small millets": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year"
+    ],
+    "Soyabean": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Whole Year",
+      "Winter"
+    ],
+    "Sugarcane": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Sunflower": [
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Sweet potato": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Tapioca": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year"
+    ],
+    "Tobacco": [
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year"
+    ],
+    "Turmeric": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Urad": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "Wheat": [
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ],
+    "other oilseeds": [
+      "Kharif",
+      "Rabi",
+      "Whole Year"
+    ]
+  },
+  "year_range": {
+    "min": 1997,
+    "max": 2014
+  },
+  "default_year": 2014,
+  "rainfall_lookup": {
+    "Andaman and Nicobar Islands": {
+      "ANDAMAN AND NICOBAR ISLANDS": {
+        "Autumn": 1024.9,
+        "Kharif": 1702.5,
+        "Rabi": 525.5,
+        "Summer": 680.2
+      },
+      "NICOBARS": {
+        "Autumn": 1266.1,
+        "Kharif": 1234.8,
+        "Rabi": 860.5,
+        "Whole Year": 2508.1
+      },
+      "NORTH AND MIDDLE ANDAMAN": {
+        "Autumn": 1266.1,
+        "Kharif": 1244.2,
+        "Rabi": 860.5,
+        "Summer": 612.4,
+        "Whole Year": 2763.1
+      },
+      "SOUTH ANDAMANS": {
+        "Autumn": 1266.1,
+        "Kharif": 1324.7,
+        "Rabi": 860.5,
+        "Summer": 694.9,
+        "Whole Year": 2508.1
+      }
+    },
+    "Andhra Pradesh": {
+      "ADILABAD": {
+        "Kharif": 488.9,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "ANANTAPUR": {
+        "Kharif": 480.6,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "CHITTOOR": {
+        "Kharif": 480.6,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "EAST GODAVARI": {
+        "Kharif": 480.6,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "GUNTUR": {
+        "Kharif": 480.6,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "HYDERABAD": {
+        "Kharif": 622.7,
+        "Rabi": 328.0
+      },
+      "KADAPA": {
+        "Kharif": 480.6,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "KARIMNAGAR": {
+        "Kharif": 488.9,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "KHAMMAM": {
+        "Kharif": 488.9,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "KRISHNA": {
+        "Kharif": 480.6,
+        "Rabi": 301.0,
+        "Whole Year": 886.3
+      },
+      "KURNOOL": {
+        "Kharif": 480.6,
+        "Rabi": 275.4,
+        "Whole Year": 886.3
+      },
+      "MAHBUBNAGAR": {
+        "Kharif": 493.2,
+        "Rabi": 249.8,
+        "Whole Year": 903.0
+      },
+      "MEDAK": {
+        "Kharif": 488.9,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "NALGONDA": {
+        "Kharif": 491.0,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "NIZAMABAD": {
+        "Kharif": 488.9,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "PRAKASAM": {
+        "Kharif": 480.6,
+        "Rabi": 275.4,
+        "Whole Year": 886.3
+      },
+      "RANGAREDDI": {
+        "Kharif": 488.9,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "SPSR NELLORE": {
+        "Kharif": 480.6,
+        "Rabi": 275.4,
+        "Whole Year": 886.3
+      },
+      "SRIKAKULAM": {
+        "Kharif": 480.6,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "VISAKHAPATANAM": {
+        "Kharif": 480.6,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "VIZIANAGARAM": {
+        "Kharif": 480.6,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "WARANGAL": {
+        "Kharif": 488.9,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      },
+      "WEST GODAVARI": {
+        "Kharif": 480.6,
+        "Rabi": 249.8,
+        "Whole Year": 886.3
+      }
+    },
+    "Arunachal Pradesh": {
+      "ANJAW": {
+        "Kharif": 1574.0,
+        "Rabi": 251.4,
+        "Whole Year": 2401.3
+      },
+      "CHANGLANG": {
+        "Kharif": 1583.7,
+        "Rabi": 251.0,
+        "Whole Year": 2401.3
+      },
+      "DIBANG VALLEY": {
+        "Kharif": 1583.7,
+        "Rabi": 276.4,
+        "Whole Year": 2399.5
+      },
+      "EAST KAMENG": {
+        "Kharif": 1583.7,
+        "Rabi": 251.4,
+        "Whole Year": 2401.3
+      },
+      "EAST SIANG": {
+        "Kharif": 1583.7,
+        "Rabi": 249.4,
+        "Whole Year": 2401.3
+      },
+      "KURUNG KUMEY": {
+        "Kharif": 1629.2,
+        "Rabi": 319.9,
+        "Whole Year": 2470.4
+      },
+      "LOHIT": {
+        "Kharif": 1583.7,
+        "Rabi": 251.0,
+        "Whole Year": 2401.3
+      },
+      "LONGDING": {
+        "Kharif": 1458.4,
+        "Whole Year": 1850.9
+      },
+      "LOWER DIBANG VALLEY": {
+        "Kharif": 1629.2,
+        "Rabi": 251.0,
+        "Whole Year": 2403.2
+      },
+      "LOWER SUBANSIRI": {
+        "Kharif": 1583.7,
+        "Rabi": 247.3,
+        "Whole Year": 2401.3
+      },
+      "NAMSAI": {
+        "Whole Year": 2403.2
+      },
+      "PAPUM PARE": {
+        "Kharif": 1583.7,
+        "Rabi": 251.0,
+        "Whole Year": 2401.3
+      },
+      "TAWANG": {
+        "Kharif": 1583.7,
+        "Rabi": 251.4,
+        "Whole Year": 2402.2
+      },
+      "TIRAP": {
+        "Kharif": 1583.7,
+        "Rabi": 259.5,
+        "Whole Year": 2397.7
+      },
+      "UPPER SIANG": {
+        "Kharif": 1583.7,
+        "Rabi": 270.6,
+        "Whole Year": 2401.3
+      },
+      "UPPER SUBANSIRI": {
+        "Kharif": 1583.7,
+        "Rabi": 296.0,
+        "Whole Year": 2401.3
+      },
+      "WEST KAMENG": {
+        "Kharif": 1583.7,
+        "Rabi": 251.4,
+        "Whole Year": 2401.3
+      },
+      "WEST SIANG": {
+        "Kharif": 1583.7,
+        "Rabi": 249.8,
+        "Whole Year": 2401.3
+      }
+    },
+    "Assam": {
+      "BAKSA": {
+        "Autumn": 773.9,
+        "Kharif": 1450.8,
+        "Rabi": 156.1,
+        "Summer": 462.4,
+        "Whole Year": 2221.6,
+        "Winter": 35.7
+      },
+      "BARPETA": {
+        "Autumn": 798.4,
+        "Kharif": 1642.8,
+        "Rabi": 158.6,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "BONGAIGAON": {
+        "Autumn": 798.4,
+        "Kharif": 1642.8,
+        "Rabi": 158.6,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "CACHAR": {
+        "Autumn": 798.4,
+        "Kharif": 1642.8,
+        "Rabi": 158.6,
+        "Summer": 503.5,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "CHIRANG": {
+        "Autumn": 773.9,
+        "Kharif": 1379.2,
+        "Rabi": 156.1,
+        "Summer": 462.4,
+        "Whole Year": 2221.6,
+        "Winter": 35.7
+      },
+      "DARRANG": {
+        "Autumn": 798.4,
+        "Kharif": 1642.8,
+        "Rabi": 168.0,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "DHEMAJI": {
+        "Autumn": 798.4,
+        "Kharif": 1604.7,
+        "Rabi": 158.6,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "DHUBRI": {
+        "Autumn": 798.4,
+        "Kharif": 1681.0,
+        "Rabi": 168.0,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "DIBRUGARH": {
+        "Autumn": 798.4,
+        "Kharif": 1681.0,
+        "Rabi": 177.3,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "DIMA HASAO": {
+        "Autumn": 798.4,
+        "Kharif": 1604.7,
+        "Rabi": 177.3,
+        "Summer": 601.1,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "GOALPARA": {
+        "Autumn": 798.4,
+        "Kharif": 1604.7,
+        "Rabi": 158.6,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "GOLAGHAT": {
+        "Autumn": 798.4,
+        "Kharif": 1681.0,
+        "Rabi": 177.3,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "HAILAKANDI": {
+        "Autumn": 798.4,
+        "Kharif": 1604.7,
+        "Rabi": 168.0,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "JORHAT": {
+        "Autumn": 798.4,
+        "Kharif": 1642.8,
+        "Rabi": 158.6,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "KAMRUP": {
+        "Autumn": 798.4,
+        "Kharif": 1604.7,
+        "Rabi": 158.6,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "KAMRUP METRO": {
+        "Autumn": 773.9,
+        "Kharif": 1522.5,
+        "Rabi": 156.1,
+        "Summer": 462.4,
+        "Whole Year": 2221.6,
+        "Winter": 35.7
+      },
+      "KARBI ANGLONG": {
+        "Autumn": 798.4,
+        "Kharif": 1642.8,
+        "Rabi": 158.6,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "KARIMGANJ": {
+        "Autumn": 798.4,
+        "Kharif": 1642.8,
+        "Rabi": 158.6,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "KOKRAJHAR": {
+        "Autumn": 798.4,
+        "Kharif": 1604.7,
+        "Rabi": 158.6,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "LAKHIMPUR": {
+        "Autumn": 798.4,
+        "Kharif": 1681.0,
+        "Rabi": 158.6,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "MARIGAON": {
+        "Autumn": 798.4,
+        "Kharif": 1681.0,
+        "Rabi": 158.6,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "NAGAON": {
+        "Autumn": 798.4,
+        "Kharif": 1604.7,
+        "Rabi": 158.6,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "NALBARI": {
+        "Autumn": 798.4,
+        "Kharif": 1604.7,
+        "Rabi": 158.6,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "SIVASAGAR": {
+        "Autumn": 798.4,
+        "Kharif": 1604.7,
+        "Rabi": 177.3,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "SONITPUR": {
+        "Autumn": 798.4,
+        "Kharif": 1604.7,
+        "Rabi": 158.6,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "TINSUKIA": {
+        "Autumn": 798.4,
+        "Kharif": 1604.7,
+        "Rabi": 168.0,
+        "Summer": 510.8,
+        "Whole Year": 2321.3,
+        "Winter": 54.7
+      },
+      "UDALGURI": {
+        "Autumn": 773.9,
+        "Kharif": 1522.5,
+        "Rabi": 156.1,
+        "Summer": 462.4,
+        "Whole Year": 2221.6,
+        "Winter": 35.7
+      }
+    },
+    "Bihar": {
+      "ARARIA": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "ARWAL": {
+        "Autumn": 520.8,
+        "Kharif": 906.3,
+        "Rabi": 73.8,
+        "Summer": 87.4,
+        "Whole Year": 1077.0,
+        "Winter": 27.1
+      },
+      "AURANGABAD": {
+        "Autumn": 525.8,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1305.2,
+        "Winter": 27.2
+      },
+      "BANKA": {
+        "Autumn": 525.8,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.4,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "BEGUSARAI": {
+        "Autumn": 515.7,
+        "Kharif": 1004.0,
+        "Rabi": 75.4,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "BHAGALPUR": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "BHOJPUR": {
+        "Autumn": 515.7,
+        "Kharif": 1007.5,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "BOKARO": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 81.0,
+        "Summer": 74.4,
+        "Whole Year": 1318.2,
+        "Winter": 43.7
+      },
+      "BUXAR": {
+        "Autumn": 525.8,
+        "Kharif": 1011.0,
+        "Rabi": 75.4,
+        "Summer": 87.4,
+        "Whole Year": 1306.7,
+        "Winter": 27.2
+      },
+      "CHATRA": {
+        "Autumn": 501.2,
+        "Kharif": 1137.7,
+        "Rabi": 81.0,
+        "Summer": 74.4,
+        "Whole Year": 1303.7,
+        "Winter": 43.7
+      },
+      "DARBHANGA": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "DEOGHAR": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 81.0,
+        "Summer": 81.4,
+        "Whole Year": 1303.7,
+        "Winter": 43.7
+      },
+      "DHANBAD": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 99.0,
+        "Summer": 81.4,
+        "Whole Year": 1318.2,
+        "Winter": 43.7
+      },
+      "DUMKA": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 99.0,
+        "Summer": 81.4,
+        "Whole Year": 1332.6,
+        "Winter": 43.7
+      },
+      "EAST SINGHBUM": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 117.1,
+        "Summer": 81.4,
+        "Whole Year": 1303.7,
+        "Winter": 43.7
+      },
+      "GARHWA": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 81.0,
+        "Summer": 81.4,
+        "Whole Year": 1332.6,
+        "Winter": 43.7
+      },
+      "GAYA": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "GIRIDIH": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 117.1,
+        "Summer": 81.4,
+        "Whole Year": 1332.6,
+        "Winter": 43.7
+      },
+      "GODDA": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 81.0,
+        "Summer": 74.4,
+        "Whole Year": 1318.2,
+        "Winter": 43.7
+      },
+      "GOPALGANJ": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.4,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "GUMLA": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 81.0,
+        "Summer": 81.4,
+        "Whole Year": 1318.2,
+        "Winter": 43.7
+      },
+      "HAZARIBAGH": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 81.0,
+        "Summer": 81.4,
+        "Whole Year": 1332.6,
+        "Winter": 43.7
+      },
+      "JAMUI": {
+        "Autumn": 525.8,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "JEHANABAD": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1305.2,
+        "Winter": 27.2
+      },
+      "KAIMUR (BHABUA)": {
+        "Autumn": 515.7,
+        "Kharif": 1047.7,
+        "Rabi": 73.8,
+        "Summer": 112.9,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "KATIHAR": {
+        "Autumn": 515.7,
+        "Kharif": 1029.4,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "KHAGARIA": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "KISHANGANJ": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 75.4,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "KODERMA": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 99.0,
+        "Whole Year": 1318.2,
+        "Winter": 43.7
+      },
+      "LAKHISARAI": {
+        "Autumn": 525.8,
+        "Kharif": 1029.4,
+        "Rabi": 73.8,
+        "Summer": 87.8,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "LOHARDAGA": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 81.0,
+        "Summer": 81.4,
+        "Whole Year": 1332.6,
+        "Winter": 43.7
+      },
+      "MADHEPURA": {
+        "Autumn": 515.7,
+        "Kharif": 1004.0,
+        "Rabi": 73.8,
+        "Summer": 88.4,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "MADHUBANI": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "MUNGER": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "MUZAFFARPUR": {
+        "Autumn": 515.7,
+        "Kharif": 1047.7,
+        "Rabi": 73.8,
+        "Summer": 88.4,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "NALANDA": {
+        "Autumn": 525.8,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "NAWADA": {
+        "Autumn": 525.8,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "PAKUR": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 99.0,
+        "Summer": 81.4,
+        "Whole Year": 1303.7,
+        "Winter": 43.7
+      },
+      "PALAMU": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 81.0,
+        "Summer": 81.4,
+        "Whole Year": 1318.2,
+        "Winter": 43.7
+      },
+      "PASHCHIM CHAMPARAN": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "PATNA": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.4,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "PURBI CHAMPARAN": {
+        "Autumn": 515.7,
+        "Kharif": 1029.4,
+        "Rabi": 75.4,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "PURNIA": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "RANCHI": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 81.0,
+        "Summer": 81.4,
+        "Whole Year": 1303.7,
+        "Winter": 43.7
+      },
+      "ROHTAS": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "SAHARSA": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "SAHEBGANJ": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 81.0,
+        "Summer": 81.4,
+        "Whole Year": 1318.2,
+        "Winter": 43.7
+      },
+      "SAMASTIPUR": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 75.4,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "SARAN": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "SHEIKHPURA": {
+        "Autumn": 525.8,
+        "Kharif": 1047.7,
+        "Rabi": 73.8,
+        "Summer": 108.6,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "SHEOHAR": {
+        "Autumn": 515.7,
+        "Kharif": 912.8,
+        "Rabi": 73.8,
+        "Summer": 88.4,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "SITAMARHI": {
+        "Autumn": 515.7,
+        "Kharif": 1047.7,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "SIWAN": {
+        "Autumn": 515.7,
+        "Kharif": 1007.5,
+        "Rabi": 73.8,
+        "Summer": 88.4,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "SUPAUL": {
+        "Autumn": 515.7,
+        "Kharif": 1004.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "VAISHALI": {
+        "Autumn": 515.7,
+        "Kharif": 1011.0,
+        "Rabi": 73.8,
+        "Summer": 88.3,
+        "Whole Year": 1303.7,
+        "Winter": 27.2
+      },
+      "WEST SINGHBHUM": {
+        "Autumn": 501.2,
+        "Kharif": 1148.3,
+        "Rabi": 81.0,
+        "Summer": 81.4,
+        "Whole Year": 1303.7,
+        "Winter": 43.7
+      }
+    },
+    "Chandigarh": {
+      "CHANDIGARH": {
+        "Kharif": 339.0,
+        "Rabi": 48.6,
+        "Whole Year": 471.8
+      }
+    },
+    "Chhattisgarh": {
+      "BALOD": {
+        "Kharif": 1220.5,
+        "Rabi": 108.0,
+        "Whole Year": 1274.7
+      },
+      "BALODA BAZAR": {
+        "Kharif": 1220.5,
+        "Rabi": 110.8,
+        "Whole Year": 1274.7
+      },
+      "BALRAMPUR": {
+        "Kharif": 1220.5,
+        "Rabi": 113.6,
+        "Summer": 56.0,
+        "Whole Year": 1274.7
+      },
+      "BASTAR": {
+        "Kharif": 1080.7,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      },
+      "BEMETARA": {
+        "Kharif": 1220.5,
+        "Rabi": 108.0,
+        "Whole Year": 1274.7
+      },
+      "BIJAPUR": {
+        "Kharif": 1104.8,
+        "Rabi": 106.6,
+        "Whole Year": 1244.1
+      },
+      "BILASPUR": {
+        "Kharif": 1080.7,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      },
+      "DANTEWADA": {
+        "Kharif": 1080.7,
+        "Rabi": 105.9,
+        "Whole Year": 1243.4
+      },
+      "DHAMTARI": {
+        "Kharif": 1080.7,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      },
+      "DURG": {
+        "Kharif": 1074.5,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      },
+      "GARIYABAND": {
+        "Kharif": 1220.5,
+        "Rabi": 113.6,
+        "Whole Year": 1274.7
+      },
+      "JANJGIR-CHAMPA": {
+        "Kharif": 1080.7,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      },
+      "JASHPUR": {
+        "Kharif": 1080.7,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      },
+      "KABIRDHAM": {
+        "Kharif": 1080.7,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      },
+      "KANKER": {
+        "Kharif": 1080.7,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      },
+      "KONDAGAON": {
+        "Kharif": 1220.5,
+        "Rabi": 113.6,
+        "Whole Year": 1293.8
+      },
+      "KORBA": {
+        "Kharif": 1080.7,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      },
+      "KOREA": {
+        "Kharif": 1080.7,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      },
+      "MAHASAMUND": {
+        "Kharif": 1080.7,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      },
+      "MUNGELI": {
+        "Kharif": 1220.5,
+        "Rabi": 110.8,
+        "Whole Year": 1274.7
+      },
+      "NARAYANPUR": {
+        "Kharif": 1104.8,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      },
+      "RAIGARH": {
+        "Kharif": 1080.7,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      },
+      "RAIPUR": {
+        "Kharif": 1074.5,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      },
+      "RAJNANDGAON": {
+        "Kharif": 1080.7,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      },
+      "SUKMA": {
+        "Kharif": 1192.8,
+        "Rabi": 108.0,
+        "Whole Year": 1274.7
+      },
+      "SURAJPUR": {
+        "Kharif": 1165.1,
+        "Rabi": 110.8,
+        "Whole Year": 1293.8
+      },
+      "SURGUJA": {
+        "Kharif": 1080.7,
+        "Rabi": 100.8,
+        "Whole Year": 1243.4
+      }
+    },
+    "Dadra and Nagar Haveli": {
+      "DADRA AND NAGAR HAVELI": {
+        "Kharif": 967.8,
+        "Rabi": 12.5,
+        "Winter": 1.2
+      }
+    },
+    "Daman and Diu": {
+      "DAMAN": {
+        "Kharif": 616.0
+      },
+      "DAMAN AND DIU": {
+        "Kharif": 558.5
+      },
+      "DIU": {
+        "Kharif": 616.0
+      }
+    },
+    "Delhi": {
+      "DELHI": {
+        "Kharif": 357.5,
+        "Rabi": 62.8,
+        "Whole Year": 479.9
+      },
+      "DELHI_TOTAL": {
+        "Kharif": 363.3,
+        "Rabi": 18.2,
+        "Whole Year": 439.8
+      }
+    },
+    "Goa": {
+      "GOA": {
+        "Kharif": 2724.6,
+        "Rabi": 98.5,
+        "Whole Year": 2870.4
+      },
+      "NORTH GOA": {
+        "Kharif": 2978.2,
+        "Rabi": 164.3,
+        "Whole Year": 3378.9
+      },
+      "SOUTH GOA": {
+        "Kharif": 2978.2,
+        "Rabi": 148.4,
+        "Whole Year": 3378.9
+      }
+    },
+    "Gujarat": {
+      "AHMADABAD": {
+        "Kharif": 731.6,
+        "Rabi": 9.4,
+        "Summer": 1.1,
+        "Whole Year": 817.5
+      },
+      "AMRELI": {
+        "Kharif": 731.6,
+        "Rabi": 11.3,
+        "Summer": 1.2,
+        "Whole Year": 817.5
+      },
+      "ANAND": {
+        "Kharif": 810.5,
+        "Rabi": 11.3,
+        "Summer": 0.7,
+        "Whole Year": 989.9
+      },
+      "ARAVALLI": {
+        "Kharif": 615.8,
+        "Rabi": 11.3,
+        "Summer": 2.8,
+        "Whole Year": 630.0
+      },
+      "BANAS KANTHA": {
+        "Kharif": 731.6,
+        "Rabi": 11.3,
+        "Summer": 1.1,
+        "Whole Year": 770.0
+      },
+      "BHARUCH": {
+        "Kharif": 731.6,
+        "Rabi": 9.4,
+        "Summer": 0.4,
+        "Whole Year": 792.2
+      },
+      "BHAVNAGAR": {
+        "Kharif": 731.6,
+        "Rabi": 11.3,
+        "Summer": 1.1,
+        "Whole Year": 817.5
+      },
+      "BOTAD": {
+        "Kharif": 615.8,
+        "Rabi": 11.3,
+        "Summer": 2.8,
+        "Whole Year": 630.0
+      },
+      "CHHOTAUDEPUR": {
+        "Kharif": 615.8,
+        "Rabi": 11.3,
+        "Summer": 2.8,
+        "Whole Year": 630.0
+      },
+      "DANG": {
+        "Kharif": 731.6,
+        "Rabi": 11.3,
+        "Summer": 0.4,
+        "Whole Year": 829.4
+      },
+      "DEVBHUMI DWARKA": {
+        "Kharif": 615.8,
+        "Rabi": 11.3,
+        "Summer": 2.8,
+        "Whole Year": 630.0
+      },
+      "DOHAD": {
+        "Kharif": 810.5,
+        "Rabi": 10.4,
+        "Summer": 1.1,
+        "Whole Year": 996.2
+      },
+      "GANDHINAGAR": {
+        "Kharif": 738.4,
+        "Rabi": 11.3,
+        "Summer": 1.1,
+        "Whole Year": 814.4
+      },
+      "GIR SOMNATH": {
+        "Kharif": 615.8,
+        "Rabi": 11.3,
+        "Summer": 2.8,
+        "Whole Year": 630.0
+      },
+      "JAMNAGAR": {
+        "Kharif": 731.6,
+        "Rabi": 10.4,
+        "Summer": 1.1,
+        "Whole Year": 816.0
+      },
+      "JUNAGADH": {
+        "Kharif": 731.6,
+        "Rabi": 11.3,
+        "Summer": 1.1,
+        "Whole Year": 814.4
+      },
+      "KACHCHH": {
+        "Kharif": 735.0,
+        "Rabi": 11.3,
+        "Summer": 1.1,
+        "Whole Year": 814.4
+      },
+      "KHEDA": {
+        "Kharif": 738.4,
+        "Rabi": 11.3,
+        "Summer": 1.1,
+        "Whole Year": 814.4
+      },
+      "MAHESANA": {
+        "Kharif": 731.6,
+        "Rabi": 11.3,
+        "Summer": 1.2,
+        "Whole Year": 817.5
+      },
+      "MAHISAGAR": {
+        "Kharif": 615.8,
+        "Rabi": 11.3,
+        "Summer": 2.8,
+        "Whole Year": 630.0
+      },
+      "MORBI": {
+        "Kharif": 615.8,
+        "Rabi": 11.3,
+        "Summer": 2.8,
+        "Whole Year": 630.0
+      },
+      "NARMADA": {
+        "Kharif": 980.6,
+        "Rabi": 11.3,
+        "Summer": 0.7,
+        "Whole Year": 902.2
+      },
+      "NAVSARI": {
+        "Kharif": 895.5,
+        "Rabi": 11.3,
+        "Summer": 0.2,
+        "Whole Year": 989.9
+      },
+      "PANCH MAHALS": {
+        "Kharif": 738.4,
+        "Rabi": 9.4,
+        "Summer": 1.1,
+        "Whole Year": 817.5
+      },
+      "PATAN": {
+        "Kharif": 895.5,
+        "Rabi": 11.3,
+        "Summer": 0.7,
+        "Whole Year": 814.4
+      },
+      "PORBANDAR": {
+        "Kharif": 980.6,
+        "Rabi": 11.3,
+        "Summer": 0.2,
+        "Whole Year": 989.9
+      },
+      "RAJKOT": {
+        "Kharif": 731.6,
+        "Rabi": 11.3,
+        "Summer": 1.1,
+        "Whole Year": 814.4
+      },
+      "SABAR KANTHA": {
+        "Kharif": 738.4,
+        "Rabi": 11.3,
+        "Summer": 1.1,
+        "Whole Year": 814.4
+      },
+      "SURAT": {
+        "Kharif": 731.6,
+        "Rabi": 11.3,
+        "Summer": 1.1,
+        "Whole Year": 814.4
+      },
+      "SURENDRANAGAR": {
+        "Kharif": 738.4,
+        "Rabi": 11.3,
+        "Summer": 1.1,
+        "Whole Year": 814.4
+      },
+      "TAPI": {
+        "Kharif": 738.4,
+        "Rabi": 12.6,
+        "Summer": 0.2,
+        "Whole Year": 752.4
+      },
+      "VADODARA": {
+        "Kharif": 735.0,
+        "Rabi": 11.3,
+        "Summer": 1.1,
+        "Whole Year": 816.0
+      },
+      "VALSAD": {
+        "Kharif": 731.6,
+        "Rabi": 11.3,
+        "Summer": 1.2,
+        "Whole Year": 814.4
+      }
+    },
+    "Haryana": {
+      "AMBALA": {
+        "Kharif": 363.3,
+        "Rabi": 49.6,
+        "Whole Year": 446.5
+      },
+      "BHIWANI": {
+        "Kharif": 357.5,
+        "Rabi": 49.6,
+        "Whole Year": 459.2
+      },
+      "CHARKI DADRI": {
+        "Kharif": 200.4
+      },
+      "FARIDABAD": {
+        "Kharif": 363.3,
+        "Rabi": 57.4,
+        "Whole Year": 475.8
+      },
+      "FATEHABAD": {
+        "Kharif": 357.5,
+        "Rabi": 48.6,
+        "Whole Year": 471.8
+      },
+      "GURGAON": {
+        "Kharif": 357.5,
+        "Rabi": 50.6,
+        "Whole Year": 471.8
+      },
+      "HISAR": {
+        "Kharif": 357.5,
+        "Rabi": 48.6,
+        "Whole Year": 446.5
+      },
+      "JHAJJAR": {
+        "Kharif": 357.5,
+        "Rabi": 49.6,
+        "Whole Year": 471.8
+      },
+      "JIND": {
+        "Kharif": 357.5,
+        "Rabi": 50.6,
+        "Whole Year": 446.5
+      },
+      "KAITHAL": {
+        "Kharif": 357.5,
+        "Rabi": 50.6,
+        "Whole Year": 446.5
+      },
+      "KARNAL": {
+        "Kharif": 357.5,
+        "Rabi": 50.6,
+        "Whole Year": 446.5
+      },
+      "KURUKSHETRA": {
+        "Kharif": 363.3,
+        "Rabi": 48.6,
+        "Whole Year": 446.5
+      },
+      "MAHENDRAGARH": {
+        "Kharif": 363.3,
+        "Rabi": 48.6,
+        "Whole Year": 446.5
+      },
+      "MEWAT": {
+        "Kharif": 314.5,
+        "Rabi": 29.4,
+        "Whole Year": 446.5
+      },
+      "PALWAL": {
+        "Kharif": 363.3,
+        "Rabi": 21.6,
+        "Whole Year": 391.7
+      },
+      "PANCHKULA": {
+        "Kharif": 363.3,
+        "Rabi": 50.6,
+        "Whole Year": 446.5
+      },
+      "PANIPAT": {
+        "Kharif": 363.3,
+        "Rabi": 48.6,
+        "Whole Year": 446.5
+      },
+      "REWARI": {
+        "Kharif": 363.3,
+        "Rabi": 48.6,
+        "Whole Year": 446.5
+      },
+      "ROHTAK": {
+        "Kharif": 357.5,
+        "Rabi": 48.6,
+        "Whole Year": 471.8
+      },
+      "SIRSA": {
+        "Kharif": 357.5,
+        "Rabi": 48.6,
+        "Whole Year": 433.0
+      },
+      "SONIPAT": {
+        "Kharif": 357.5,
+        "Rabi": 57.4,
+        "Whole Year": 471.8
+      },
+      "YAMUNANAGAR": {
+        "Kharif": 357.5,
+        "Rabi": 50.6,
+        "Whole Year": 446.5
+      }
+    },
+    "Himachal Pradesh": {
+      "BILASPUR": {
+        "Kharif": 696.3,
+        "Rabi": 196.6,
+        "Whole Year": 1102.5
+      },
+      "CHAMBA": {
+        "Kharif": 696.3,
+        "Rabi": 196.6,
+        "Whole Year": 1102.5
+      },
+      "HAMIRPUR": {
+        "Kharif": 732.8,
+        "Rabi": 196.6,
+        "Whole Year": 1089.0
+      },
+      "KANGRA": {
+        "Kharif": 696.3,
+        "Rabi": 196.6,
+        "Whole Year": 1102.5
+      },
+      "KINNAUR": {
+        "Kharif": 732.8,
+        "Rabi": 194.4,
+        "Whole Year": 1075.5
+      },
+      "KULLU": {
+        "Kharif": 732.8,
+        "Rabi": 196.6,
+        "Whole Year": 1102.5
+      },
+      "LAHUL AND SPITI": {
+        "Kharif": 736.5,
+        "Rabi": 199.0,
+        "Whole Year": 1036.0
+      },
+      "MANDI": {
+        "Kharif": 732.8,
+        "Rabi": 196.6,
+        "Whole Year": 1089.0
+      },
+      "SHIMLA": {
+        "Kharif": 696.3,
+        "Rabi": 196.6,
+        "Whole Year": 1102.5
+      },
+      "SIRMAUR": {
+        "Kharif": 696.3,
+        "Rabi": 196.6,
+        "Whole Year": 1102.5
+      },
+      "SOLAN": {
+        "Kharif": 732.8,
+        "Rabi": 196.6,
+        "Whole Year": 1089.0
+      },
+      "UNA": {
+        "Kharif": 696.3,
+        "Rabi": 196.6,
+        "Whole Year": 1089.0
+      }
+    },
+    "Jammu and Kashmir": {
+      "ANANTNAG": {
+        "Kharif": 499.7,
+        "Rabi": 325.8,
+        "Whole Year": 795.4
+      },
+      "BADGAM": {
+        "Kharif": 510.2,
+        "Rabi": 315.3,
+        "Whole Year": 989.3
+      },
+      "BANDIPORA": {
+        "Kharif": 520.6,
+        "Rabi": 311.1
+      },
+      "BARAMULLA": {
+        "Kharif": 520.6,
+        "Rabi": 325.8,
+        "Whole Year": 795.4
+      },
+      "DODA": {
+        "Kharif": 498.0,
+        "Rabi": 319.5,
+        "Whole Year": 892.4
+      },
+      "GANDERBAL": {
+        "Kharif": 558.8,
+        "Rabi": 306.5
+      },
+      "JAMMU": {
+        "Kharif": 498.0,
+        "Rabi": 311.1,
+        "Whole Year": 795.4
+      },
+      "KARGIL": {
+        "Kharif": 539.7,
+        "Rabi": 311.1
+      },
+      "KATHUA": {
+        "Kharif": 498.0,
+        "Rabi": 311.1,
+        "Whole Year": 989.3
+      },
+      "KISHTWAR": {
+        "Kharif": 539.7,
+        "Rabi": 311.1
+      },
+      "KULGAM": {
+        "Kharif": 520.6,
+        "Rabi": 306.5
+      },
+      "KUPWARA": {
+        "Kharif": 499.7,
+        "Rabi": 230.4,
+        "Whole Year": 795.4
+      },
+      "LEH LADAKH": {
+        "Kharif": 539.7,
+        "Rabi": 311.1,
+        "Whole Year": 795.4
+      },
+      "POONCH": {
+        "Kharif": 498.8,
+        "Rabi": 311.1,
+        "Whole Year": 989.3
+      },
+      "PULWAMA": {
+        "Kharif": 498.0,
+        "Rabi": 315.3,
+        "Whole Year": 795.4
+      },
+      "RAJAURI": {
+        "Kharif": 498.0,
+        "Rabi": 315.3,
+        "Whole Year": 989.3
+      },
+      "RAMBAN": {
+        "Kharif": 539.7,
+        "Rabi": 311.1
+      },
+      "REASI": {
+        "Kharif": 520.6,
+        "Rabi": 311.1
+      },
+      "SAMBA": {
+        "Kharif": 520.6,
+        "Rabi": 311.1
+      },
+      "SHOPIAN": {
+        "Kharif": 520.6,
+        "Rabi": 311.1
+      },
+      "SRINAGAR": {
+        "Kharif": 498.0,
+        "Rabi": 319.5,
+        "Whole Year": 892.4
+      },
+      "UDHAMPUR": {
+        "Kharif": 499.7,
+        "Rabi": 319.5,
+        "Whole Year": 989.3
+      }
+    },
+    "Jharkhand": {
+      "BOKARO": {
+        "Autumn": 631.0,
+        "Rabi": 103.5,
+        "Winter": 19.0
+      },
+      "CHATRA": {
+        "Autumn": 648.6,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Whole Year": 1178.6,
+        "Winter": 22.2
+      },
+      "DEOGHAR": {
+        "Autumn": 613.3,
+        "Rabi": 103.5,
+        "Winter": 20.6
+      },
+      "DHANBAD": {
+        "Autumn": 613.3,
+        "Rabi": 103.5,
+        "Winter": 19.0
+      },
+      "DUMKA": {
+        "Autumn": 648.6,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Winter": 22.2
+      },
+      "EAST SINGHBUM": {
+        "Autumn": 613.3,
+        "Rabi": 103.5,
+        "Whole Year": 1064.5,
+        "Winter": 22.2
+      },
+      "GARHWA": {
+        "Autumn": 613.3,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Whole Year": 1178.6,
+        "Winter": 22.2
+      },
+      "GIRIDIH": {
+        "Autumn": 631.0,
+        "Rabi": 103.5,
+        "Whole Year": 1299.0,
+        "Winter": 20.6
+      },
+      "GODDA": {
+        "Autumn": 631.0,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Whole Year": 1178.6,
+        "Winter": 22.2
+      },
+      "GUMLA": {
+        "Autumn": 631.0,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Whole Year": 1129.3,
+        "Winter": 22.2
+      },
+      "HAZARIBAGH": {
+        "Autumn": 631.0,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Whole Year": 1178.6,
+        "Winter": 22.2
+      },
+      "JAMTARA": {
+        "Autumn": 613.3,
+        "Rabi": 103.5,
+        "Winter": 22.2
+      },
+      "KHUNTI": {
+        "Autumn": 590.6,
+        "Rabi": 103.5,
+        "Winter": 22.2
+      },
+      "KODERMA": {
+        "Autumn": 613.3,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Whole Year": 1156.6,
+        "Winter": 22.2
+      },
+      "LATEHAR": {
+        "Autumn": 613.3,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Whole Year": 1178.6,
+        "Winter": 22.2
+      },
+      "LOHARDAGA": {
+        "Autumn": 631.0,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Whole Year": 1129.3,
+        "Winter": 22.2
+      },
+      "PAKUR": {
+        "Autumn": 613.3,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Whole Year": 1200.6,
+        "Winter": 22.2
+      },
+      "PALAMU": {
+        "Autumn": 648.6,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Whole Year": 1156.6,
+        "Winter": 22.2
+      },
+      "RAMGARH": {
+        "Autumn": 590.6,
+        "Rabi": 103.5,
+        "Winter": 22.2
+      },
+      "RANCHI": {
+        "Autumn": 631.0,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Whole Year": 1299.0,
+        "Winter": 22.2
+      },
+      "SAHEBGANJ": {
+        "Autumn": 648.6,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Whole Year": 1102.0,
+        "Winter": 19.0
+      },
+      "SARAIKELA KHARSAWAN": {
+        "Autumn": 613.3,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Whole Year": 1102.0,
+        "Winter": 22.2
+      },
+      "SIMDEGA": {
+        "Autumn": 613.3,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Whole Year": 1356.0,
+        "Winter": 22.2
+      },
+      "WEST SINGHBHUM": {
+        "Autumn": 613.3,
+        "Kharif": 937.2,
+        "Rabi": 103.5,
+        "Winter": 22.2
+      }
+    },
+    "Karnataka": {
+      "BAGALKOTE": {
+        "Kharif": 440.3,
+        "Rabi": 125.6,
+        "Summer": 75.8,
+        "Whole Year": 661.4
+      },
+      "BALLARI": {
+        "Kharif": 721.7,
+        "Rabi": 206.1,
+        "Summer": 162.0,
+        "Whole Year": 1105.7
+      },
+      "BELAGAVI": {
+        "Kharif": 440.3,
+        "Rabi": 125.6,
+        "Summer": 74.1,
+        "Whole Year": 661.4
+      },
+      "BENGALURU RURAL": {
+        "Kharif": 740.7,
+        "Rabi": 206.1,
+        "Summer": 162.0,
+        "Whole Year": 1105.7
+      },
+      "BENGALURU URBAN": {
+        "Kharif": 740.7,
+        "Rabi": 206.1,
+        "Summer": 162.0,
+        "Whole Year": 1028.3
+      },
+      "BIDAR": {
+        "Kharif": 440.3,
+        "Rabi": 125.6,
+        "Summer": 75.8,
+        "Whole Year": 661.4
+      },
+      "CHAMARAJANAGARA": {
+        "Kharif": 721.7,
+        "Rabi": 206.1,
+        "Summer": 162.0,
+        "Whole Year": 1105.7
+      },
+      "CHIKKABALLAPURA": {
+        "Kharif": 794.5,
+        "Rabi": 201.8,
+        "Summer": 162.0,
+        "Whole Year": 1105.7
+      },
+      "CHIKKAMAGALURU": {
+        "Kharif": 740.7,
+        "Rabi": 210.8,
+        "Summer": 162.0,
+        "Whole Year": 1105.7
+      },
+      "CHITRADURGA": {
+        "Kharif": 721.7,
+        "Rabi": 206.1,
+        "Summer": 162.0,
+        "Whole Year": 1105.7
+      },
+      "DAKSHINA KANNADA": {
+        "Kharif": 3088.0,
+        "Rabi": 257.9,
+        "Summer": 133.8,
+        "Whole Year": 3563.9
+      },
+      "DAVANGERE": {
+        "Kharif": 721.7,
+        "Rabi": 206.1,
+        "Summer": 162.0,
+        "Whole Year": 1040.5
+      },
+      "DHARWAD": {
+        "Kharif": 482.5,
+        "Rabi": 125.6,
+        "Summer": 74.1,
+        "Whole Year": 661.4
+      },
+      "GADAG": {
+        "Kharif": 440.3,
+        "Rabi": 125.6,
+        "Summer": 74.9,
+        "Whole Year": 661.4
+      },
+      "HASSAN": {
+        "Kharif": 721.7,
+        "Rabi": 210.8,
+        "Summer": 162.0,
+        "Whole Year": 1105.7
+      },
+      "HAVERI": {
+        "Kharif": 440.3,
+        "Rabi": 125.6,
+        "Summer": 74.9,
+        "Whole Year": 661.4
+      },
+      "KALABURAGI": {
+        "Kharif": 440.3,
+        "Rabi": 125.6,
+        "Summer": 74.1,
+        "Whole Year": 661.4
+      },
+      "KODAGU": {
+        "Kharif": 721.7,
+        "Rabi": 206.1,
+        "Summer": 162.0,
+        "Whole Year": 1105.7
+      },
+      "KOLAR": {
+        "Kharif": 740.7,
+        "Rabi": 215.4,
+        "Summer": 162.0,
+        "Whole Year": 1073.1
+      },
+      "KOPPAL": {
+        "Kharif": 440.3,
+        "Rabi": 125.6,
+        "Summer": 74.1,
+        "Whole Year": 661.4
+      },
+      "MANDYA": {
+        "Kharif": 731.2,
+        "Rabi": 206.1,
+        "Summer": 162.0,
+        "Whole Year": 1040.5
+      },
+      "MYSURU": {
+        "Kharif": 731.2,
+        "Rabi": 210.8,
+        "Summer": 157.3,
+        "Whole Year": 1105.7
+      },
+      "RAICHUR": {
+        "Kharif": 440.3,
+        "Rabi": 125.6,
+        "Summer": 74.1,
+        "Whole Year": 661.4
+      },
+      "RAMANAGARA": {
+        "Kharif": 794.5,
+        "Rabi": 201.8,
+        "Summer": 162.0,
+        "Whole Year": 1105.7
+      },
+      "SHIVAMOGGA": {
+        "Kharif": 721.7,
+        "Rabi": 206.1,
+        "Summer": 162.0,
+        "Whole Year": 1105.7
+      },
+      "TUMAKURU": {
+        "Kharif": 731.2,
+        "Rabi": 206.1,
+        "Summer": 162.0,
+        "Whole Year": 1105.7
+      },
+      "UDUPI": {
+        "Kharif": 3086.0,
+        "Rabi": 256.1,
+        "Summer": 143.6,
+        "Whole Year": 3529.3
+      },
+      "UTTARA KANNADA": {
+        "Kharif": 3084.0,
+        "Rabi": 257.9,
+        "Summer": 143.6,
+        "Whole Year": 3636.0
+      },
+      "VIJAYAPURA": {
+        "Kharif": 482.5,
+        "Rabi": 125.6,
+        "Summer": 74.1,
+        "Whole Year": 661.4
+      },
+      "YADAGIRI": {
+        "Kharif": 482.5,
+        "Rabi": 125.6,
+        "Summer": 75.8,
+        "Whole Year": 620.2
+      }
+    },
+    "Kerala": {
+      "ALAPPUZHA": {
+        "Autumn": 983.2,
+        "Kharif": 1900.2,
+        "Summer": 362.0,
+        "Whole Year": 2911.3,
+        "Winter": 188.8
+      },
+      "ERNAKULAM": {
+        "Autumn": 983.2,
+        "Kharif": 1900.2,
+        "Summer": 362.0,
+        "Whole Year": 2911.3,
+        "Winter": 188.8
+      },
+      "IDUKKI": {
+        "Autumn": 983.2,
+        "Kharif": 1739.3,
+        "Summer": 362.0,
+        "Whole Year": 2911.3,
+        "Winter": 215.9
+      },
+      "KANNUR": {
+        "Autumn": 983.2,
+        "Kharif": 2244.7,
+        "Summer": 362.0,
+        "Whole Year": 2911.3,
+        "Winter": 215.9
+      },
+      "KASARAGOD": {
+        "Autumn": 983.2,
+        "Kharif": 1869.3,
+        "Summer": 362.0,
+        "Whole Year": 2911.3,
+        "Winter": 215.9
+      },
+      "KOLLAM": {
+        "Autumn": 983.2,
+        "Kharif": 1739.3,
+        "Summer": 363.2,
+        "Whole Year": 2911.3,
+        "Winter": 188.8
+      },
+      "KOTTAYAM": {
+        "Autumn": 983.2,
+        "Kharif": 1662.0,
+        "Summer": 362.0,
+        "Whole Year": 2911.3,
+        "Winter": 215.9
+      },
+      "KOZHIKODE": {
+        "Autumn": 983.2,
+        "Kharif": 1869.3,
+        "Summer": 362.0,
+        "Whole Year": 2911.3,
+        "Winter": 215.9
+      },
+      "MALAPPURAM": {
+        "Autumn": 983.2,
+        "Kharif": 1869.3,
+        "Summer": 362.0,
+        "Whole Year": 2911.3,
+        "Winter": 188.8
+      },
+      "PALAKKAD": {
+        "Autumn": 983.2,
+        "Kharif": 1869.3,
+        "Summer": 362.0,
+        "Whole Year": 2911.3,
+        "Winter": 188.8
+      },
+      "PATHANAMTHITTA": {
+        "Autumn": 983.2,
+        "Kharif": 1722.9,
+        "Summer": 362.0,
+        "Whole Year": 2911.3,
+        "Winter": 215.9
+      },
+      "THIRUVANANTHAPURAM": {
+        "Autumn": 983.2,
+        "Kharif": 2024.1,
+        "Summer": 362.0,
+        "Whole Year": 2911.3,
+        "Winter": 215.9
+      },
+      "THRISSUR": {
+        "Autumn": 983.2,
+        "Kharif": 1900.2,
+        "Summer": 362.0,
+        "Whole Year": 2911.3,
+        "Winter": 188.8
+      },
+      "WAYANAD": {
+        "Kharif": 1722.9,
+        "Summer": 362.0,
+        "Whole Year": 2911.3,
+        "Winter": 188.8
+      }
+    },
+    "Madhya Pradesh": {
+      "AGAR MALWA": {
+        "Kharif": 1303.6,
+        "Rabi": 137.6,
+        "Whole Year": 1360.5
+      },
+      "ALIRAJPUR": {
+        "Kharif": 1009.2,
+        "Rabi": 53.3,
+        "Whole Year": 892.1
+      },
+      "ANUPPUR": {
+        "Kharif": 984.3,
+        "Rabi": 43.6,
+        "Whole Year": 892.7
+      },
+      "ASHOKNAGAR": {
+        "Kharif": 984.3,
+        "Rabi": 43.6,
+        "Whole Year": 893.2
+      },
+      "BALAGHAT": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "BARWANI": {
+        "Kharif": 879.4,
+        "Rabi": 60.2,
+        "Whole Year": 925.6
+      },
+      "BASTAR": {
+        "Kharif": 984.4,
+        "Rabi": 110.0,
+        "Whole Year": 1248.3
+      },
+      "BETUL": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "BHIND": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "BHOPAL": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "BILASPUR": {
+        "Kharif": 984.4,
+        "Rabi": 110.0,
+        "Whole Year": 1248.3
+      },
+      "BURHANPUR": {
+        "Kharif": 984.3,
+        "Rabi": 43.6,
+        "Whole Year": 893.2
+      },
+      "CHHATARPUR": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "CHHINDWARA": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "DAMOH": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "DANTEWADA": {
+        "Kharif": 1133.6,
+        "Rabi": 110.0,
+        "Whole Year": 1248.3
+      },
+      "DATIA": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "DEWAS": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "DHAMTARI": {
+        "Kharif": 1133.6,
+        "Rabi": 110.0,
+        "Whole Year": 1248.3
+      },
+      "DHAR": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "DINDORI": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "DURG": {
+        "Kharif": 984.4,
+        "Rabi": 110.0,
+        "Whole Year": 1248.3
+      },
+      "GUNA": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "GWALIOR": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "HARDA": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "HOSHANGABAD": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "INDORE": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "JABALPUR": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "JANJGIR-CHAMPA": {
+        "Kharif": 1133.6,
+        "Rabi": 110.0,
+        "Whole Year": 1248.3
+      },
+      "JASHPUR": {
+        "Kharif": 1133.6,
+        "Rabi": 89.5,
+        "Whole Year": 1248.3
+      },
+      "JHABUA": {
+        "Kharif": 879.4,
+        "Rabi": 60.2,
+        "Whole Year": 925.6
+      },
+      "KABIRDHAM": {
+        "Kharif": 879.4,
+        "Rabi": 68.9,
+        "Whole Year": 970.2
+      },
+      "KANKER": {
+        "Kharif": 1133.6,
+        "Rabi": 89.5,
+        "Whole Year": 1248.3
+      },
+      "KATNI": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "KHANDWA": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "KHARGONE": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "KORBA": {
+        "Kharif": 1006.5,
+        "Rabi": 68.9,
+        "Whole Year": 1248.3
+      },
+      "KOREA": {
+        "Kharif": 1133.6,
+        "Rabi": 68.9,
+        "Whole Year": 1248.3
+      },
+      "MAHASAMUND": {
+        "Kharif": 1133.6,
+        "Rabi": 89.5,
+        "Whole Year": 1248.3
+      },
+      "MANDLA": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "MANDSAUR": {
+        "Kharif": 984.3,
+        "Rabi": 60.2,
+        "Whole Year": 925.6
+      },
+      "MORENA": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "NARSINGHPUR": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "NEEMUCH": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "PANNA": {
+        "Kharif": 984.3,
+        "Rabi": 56.8,
+        "Whole Year": 925.6
+      },
+      "RAIPUR": {
+        "Kharif": 984.4,
+        "Rabi": 110.0,
+        "Whole Year": 1248.3
+      },
+      "RAISEN": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "RAJGARH": {
+        "Kharif": 984.3,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "RAJNANDGAON": {
+        "Kharif": 984.4,
+        "Rabi": 110.0,
+        "Whole Year": 1248.3
+      },
+      "RATLAM": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "REWA": {
+        "Kharif": 984.3,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "SAGAR": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "SATNA": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "SEHORE": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "SEONI": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "SHAHDOL": {
+        "Kharif": 984.3,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "SHAJAPUR": {
+        "Kharif": 879.4,
+        "Rabi": 56.8,
+        "Whole Year": 925.6
+      },
+      "SHEOPUR": {
+        "Kharif": 865.1,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "SHIVPURI": {
+        "Kharif": 879.4,
+        "Rabi": 60.2,
+        "Whole Year": 925.6
+      },
+      "SIDHI": {
+        "Kharif": 931.9,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "SINGRAULI": {
+        "Kharif": 1009.2,
+        "Rabi": 40.8,
+        "Whole Year": 892.1
+      },
+      "SURGUJA": {
+        "Kharif": 984.4,
+        "Rabi": 110.0,
+        "Whole Year": 1248.3
+      },
+      "TIKAMGARH": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "UJJAIN": {
+        "Kharif": 879.4,
+        "Rabi": 60.2,
+        "Whole Year": 925.6
+      },
+      "UMARIA": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      },
+      "VIDISHA": {
+        "Kharif": 879.4,
+        "Rabi": 53.3,
+        "Whole Year": 925.6
+      }
+    },
+    "Maharashtra": {
+      "AHMEDNAGAR": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 19.9,
+        "Whole Year": 1338.0
+      },
+      "AKOLA": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 19.9,
+        "Whole Year": 1354.3
+      },
+      "AMRAVATI": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 21.6,
+        "Whole Year": 1338.0
+      },
+      "AURANGABAD": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 21.6,
+        "Whole Year": 1338.0
+      },
+      "BEED": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 20.7,
+        "Whole Year": 1338.0
+      },
+      "BHANDARA": {
+        "Kharif": 1273.2,
+        "Rabi": 97.8,
+        "Summer": 19.9,
+        "Whole Year": 1338.0
+      },
+      "BULDHANA": {
+        "Kharif": 1273.2,
+        "Rabi": 97.8,
+        "Summer": 21.6,
+        "Whole Year": 1338.0
+      },
+      "CHANDRAPUR": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 19.9,
+        "Whole Year": 1308.3
+      },
+      "DHULE": {
+        "Kharif": 1273.2,
+        "Rabi": 96.2,
+        "Summer": 21.6,
+        "Whole Year": 1338.0
+      },
+      "GADCHIROLI": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 17.7,
+        "Whole Year": 1308.3
+      },
+      "GONDIA": {
+        "Kharif": 1266.5,
+        "Rabi": 81.0,
+        "Summer": 18.6,
+        "Whole Year": 1338.0
+      },
+      "HINGOLI": {
+        "Kharif": 1273.2,
+        "Rabi": 81.0,
+        "Summer": 21.6,
+        "Whole Year": 1354.3
+      },
+      "JALGAON": {
+        "Kharif": 1273.2,
+        "Rabi": 97.8,
+        "Summer": 20.7,
+        "Whole Year": 1338.0
+      },
+      "JALNA": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 20.7,
+        "Whole Year": 1338.0
+      },
+      "KOLHAPUR": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 19.9,
+        "Whole Year": 1338.0
+      },
+      "LATUR": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 19.9,
+        "Whole Year": 1354.3
+      },
+      "MUMBAI": {
+        "Autumn": 594.1
+      },
+      "NAGPUR": {
+        "Kharif": 1273.2,
+        "Rabi": 97.8,
+        "Summer": 19.9,
+        "Whole Year": 1338.0
+      },
+      "NANDED": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 19.9,
+        "Whole Year": 1354.3
+      },
+      "NANDURBAR": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 21.6,
+        "Whole Year": 1338.0
+      },
+      "NASHIK": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 19.9,
+        "Whole Year": 1354.3
+      },
+      "OSMANABAD": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 19.9,
+        "Whole Year": 1338.0
+      },
+      "PALGHAR": {
+        "Kharif": 1163.0,
+        "Rabi": 81.0,
+        "Summer": 24.0
+      },
+      "PARBHANI": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 19.9,
+        "Whole Year": 1338.0
+      },
+      "PUNE": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 19.9,
+        "Whole Year": 1338.0
+      },
+      "RAIGAD": {
+        "Kharif": 1273.2,
+        "Rabi": 71.2,
+        "Summer": 19.9,
+        "Whole Year": 1311.7
+      },
+      "RATNAGIRI": {
+        "Kharif": 1273.2,
+        "Rabi": 71.2,
+        "Summer": 20.7,
+        "Whole Year": 1311.7
+      },
+      "SANGLI": {
+        "Kharif": 1273.2,
+        "Rabi": 97.8,
+        "Summer": 19.9,
+        "Whole Year": 1338.0
+      },
+      "SATARA": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 21.6,
+        "Whole Year": 1338.0
+      },
+      "SINDHUDURG": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 19.9,
+        "Whole Year": 1478.9
+      },
+      "SOLAPUR": {
+        "Kharif": 1273.2,
+        "Rabi": 97.8,
+        "Summer": 19.9,
+        "Whole Year": 1338.0
+      },
+      "THANE": {
+        "Kharif": 1273.2,
+        "Rabi": 81.0,
+        "Summer": 19.9,
+        "Whole Year": 1311.7
+      },
+      "WARDHA": {
+        "Kharif": 1273.2,
+        "Rabi": 97.8,
+        "Summer": 19.9,
+        "Whole Year": 1338.0
+      },
+      "WASHIM": {
+        "Kharif": 1273.2,
+        "Rabi": 81.0,
+        "Summer": 21.6,
+        "Whole Year": 1335.6
+      },
+      "YAVATMAL": {
+        "Kharif": 1273.2,
+        "Rabi": 94.6,
+        "Summer": 19.9,
+        "Whole Year": 1338.0
+      }
+    },
+    "Manipur": {
+      "BISHNUPUR": {
+        "Autumn": 688.2,
+        "Kharif": 1122.6,
+        "Rabi": 192.8,
+        "Summer": 654.6,
+        "Whole Year": 1960.8,
+        "Winter": 106.5
+      },
+      "CHANDEL": {
+        "Autumn": 688.2,
+        "Kharif": 1234.0,
+        "Rabi": 192.8,
+        "Summer": 445.7,
+        "Whole Year": 1960.8,
+        "Winter": 106.5
+      },
+      "CHURACHANDPUR": {
+        "Autumn": 688.2,
+        "Kharif": 1178.3,
+        "Rabi": 149.4,
+        "Summer": 445.7,
+        "Whole Year": 1960.8,
+        "Winter": 106.5
+      },
+      "IMPHAL EAST": {
+        "Autumn": 688.2,
+        "Kharif": 1122.6,
+        "Rabi": 149.4,
+        "Summer": 654.6,
+        "Whole Year": 1960.8,
+        "Winter": 106.5
+      },
+      "IMPHAL WEST": {
+        "Autumn": 688.2,
+        "Kharif": 1122.6,
+        "Rabi": 149.4,
+        "Summer": 654.6,
+        "Whole Year": 1960.8,
+        "Winter": 106.5
+      },
+      "SENAPATI": {
+        "Autumn": 688.2,
+        "Kharif": 1234.0,
+        "Rabi": 192.8,
+        "Summer": 445.7,
+        "Whole Year": 1960.8,
+        "Winter": 106.5
+      },
+      "TAMENGLONG": {
+        "Autumn": 688.2,
+        "Kharif": 1122.6,
+        "Rabi": 149.4,
+        "Summer": 445.7,
+        "Whole Year": 1669.2,
+        "Winter": 106.5
+      },
+      "THOUBAL": {
+        "Autumn": 688.2,
+        "Kharif": 1122.6,
+        "Rabi": 149.4,
+        "Summer": 550.2,
+        "Whole Year": 1960.8,
+        "Winter": 106.5
+      },
+      "UKHRUL": {
+        "Autumn": 688.2,
+        "Kharif": 1122.6,
+        "Rabi": 149.4,
+        "Summer": 445.7,
+        "Whole Year": 1960.8,
+        "Winter": 106.5
+      }
+    },
+    "Meghalaya": {
+      "EAST GARO HILLS": {
+        "Autumn": 782.0,
+        "Kharif": 1604.7,
+        "Rabi": 156.1,
+        "Summer": 480.8,
+        "Whole Year": 2498.7,
+        "Winter": 35.7
+      },
+      "EAST JAINTIA HILLS": {
+        "Autumn": 782.0,
+        "Kharif": 1604.7,
+        "Rabi": 156.1,
+        "Summer": 480.8,
+        "Whole Year": 2530.4,
+        "Winter": 35.7
+      },
+      "EAST KHASI HILLS": {
+        "Autumn": 782.0,
+        "Kharif": 1604.7,
+        "Rabi": 156.1,
+        "Summer": 480.8,
+        "Whole Year": 2530.4,
+        "Winter": 35.7
+      },
+      "NORTH GARO HILLS": {
+        "Autumn": 930.5,
+        "Kharif": 1424.8,
+        "Rabi": 68.4,
+        "Summer": 422.5,
+        "Whole Year": 1682.6,
+        "Winter": 33.6
+      },
+      "RI BHOI": {
+        "Autumn": 782.0,
+        "Kharif": 1604.7,
+        "Rabi": 156.1,
+        "Summer": 480.8,
+        "Whole Year": 2530.4,
+        "Winter": 35.7
+      },
+      "SOUTH GARO HILLS": {
+        "Autumn": 782.0,
+        "Kharif": 1642.8,
+        "Rabi": 156.1,
+        "Summer": 480.8,
+        "Whole Year": 2498.7,
+        "Winter": 35.7
+      },
+      "SOUTH WEST GARO HILLS": {
+        "Autumn": 930.5,
+        "Kharif": 1681.0,
+        "Rabi": 68.4,
+        "Summer": 422.5,
+        "Whole Year": 1682.6,
+        "Winter": 33.6
+      },
+      "SOUTH WEST KHASI HILLS": {
+        "Autumn": 930.5,
+        "Kharif": 1168.5,
+        "Rabi": 104.0,
+        "Summer": 422.5,
+        "Whole Year": 1682.6,
+        "Winter": 33.6
+      },
+      "WEST GARO HILLS": {
+        "Autumn": 782.0,
+        "Kharif": 1642.8,
+        "Rabi": 156.1,
+        "Summer": 480.8,
+        "Whole Year": 2514.6,
+        "Winter": 35.7
+      },
+      "WEST JAINTIA HILLS": {
+        "Autumn": 930.5,
+        "Kharif": 1424.8,
+        "Rabi": 68.4,
+        "Summer": 422.5,
+        "Whole Year": 1682.6,
+        "Winter": 33.6
+      },
+      "WEST KHASI HILLS": {
+        "Autumn": 782.0,
+        "Kharif": 1604.7,
+        "Rabi": 156.1,
+        "Summer": 447.5,
+        "Whole Year": 2498.7,
+        "Winter": 35.7
+      }
+    },
+    "Mizoram": {
+      "AIZAWL": {
+        "Autumn": 658.3,
+        "Kharif": 1237.4,
+        "Rabi": 203.1,
+        "Whole Year": 1962.9
+      },
+      "CHAMPHAI": {
+        "Autumn": 658.3,
+        "Kharif": 1237.2,
+        "Rabi": 192.8,
+        "Whole Year": 1960.8
+      },
+      "KOLASIB": {
+        "Autumn": 658.3,
+        "Kharif": 1237.2,
+        "Rabi": 192.8,
+        "Whole Year": 1961.8
+      },
+      "LAWNGTLAI": {
+        "Autumn": 658.3,
+        "Kharif": 1094.5,
+        "Rabi": 155.9,
+        "Whole Year": 1599.9
+      },
+      "LUNGLEI": {
+        "Autumn": 658.3,
+        "Kharif": 1237.2,
+        "Rabi": 192.8,
+        "Whole Year": 1961.8
+      },
+      "MAMIT": {
+        "Autumn": 658.3,
+        "Kharif": 1122.6,
+        "Rabi": 192.8,
+        "Whole Year": 1612.4
+      },
+      "SAIHA": {
+        "Autumn": 658.3,
+        "Kharif": 1122.6,
+        "Rabi": 217.6,
+        "Whole Year": 1612.4
+      },
+      "SERCHHIP": {
+        "Autumn": 658.3,
+        "Kharif": 1108.6,
+        "Rabi": 149.4,
+        "Whole Year": 1612.4
+      }
+    },
+    "Nagaland": {
+      "DIMAPUR": {
+        "Kharif": 1234.0,
+        "Rabi": 192.8,
+        "Whole Year": 1981.1
+      },
+      "KIPHIRE": {
+        "Kharif": 1094.5,
+        "Rabi": 149.4
+      },
+      "KOHIMA": {
+        "Kharif": 1237.2,
+        "Rabi": 192.8,
+        "Whole Year": 1999.3
+      },
+      "LONGLENG": {
+        "Kharif": 1094.5,
+        "Rabi": 149.4
+      },
+      "MOKOKCHUNG": {
+        "Kharif": 1237.2,
+        "Rabi": 192.8,
+        "Whole Year": 2014.2
+      },
+      "MON": {
+        "Kharif": 1234.0,
+        "Rabi": 192.8,
+        "Whole Year": 2014.2
+      },
+      "PEREN": {
+        "Kharif": 1094.5,
+        "Rabi": 149.4
+      },
+      "PHEK": {
+        "Kharif": 1235.6,
+        "Rabi": 192.8,
+        "Whole Year": 2029.0
+      },
+      "TUENSANG": {
+        "Kharif": 1237.2,
+        "Rabi": 192.8,
+        "Whole Year": 2014.2
+      },
+      "WOKHA": {
+        "Kharif": 1237.2,
+        "Rabi": 192.8,
+        "Whole Year": 1999.3
+      },
+      "ZUNHEBOTO": {
+        "Kharif": 1234.0,
+        "Rabi": 192.8,
+        "Whole Year": 1999.3
+      }
+    },
+    "Odisha": {
+      "ANUGUL": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "BALANGIR": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "BALESHWAR": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "BARGARH": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 162.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "BHADRAK": {
+        "Autumn": 741.6,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "BOUDH": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "CUTTACK": {
+        "Autumn": 727.9,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "DEOGARH": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "DHENKANAL": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 200.4,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "GAJAPATI": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "GANJAM": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "JAGATSINGHAPUR": {
+        "Autumn": 767.2,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "JAJAPUR": {
+        "Autumn": 741.6,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "JHARSUGUDA": {
+        "Autumn": 741.6,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 107.8,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "KALAHANDI": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "KANDHAMAL": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 108.0,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "KENDRAPARA": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 200.4,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "KENDUJHAR": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 110.7,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "KHORDHA": {
+        "Autumn": 720.2,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "KORAPUT": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "MALKANGIRI": {
+        "Autumn": 741.6,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 110.7,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "MAYURBHANJ": {
+        "Autumn": 741.6,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "NABARANGPUR": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "NAYAGARH": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "NUAPADA": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "PURI": {
+        "Autumn": 665.1,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "RAYAGADA": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "SAMBALPUR": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 113.4,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "SONEPUR": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 110.7,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      },
+      "SUNDARGARH": {
+        "Autumn": 755.3,
+        "Kharif": 1085.4,
+        "Rabi": 170.7,
+        "Summer": 118.5,
+        "Whole Year": 1337.6,
+        "Winter": 51.6
+      }
+    },
+    "Puducherry": {
+      "KARAIKAL": {
+        "Autumn": 480.0,
+        "Kharif": 321.5,
+        "Rabi": 512.8,
+        "Summer": 124.2,
+        "Whole Year": 925.0,
+        "Winter": 356.6
+      },
+      "MAHE": {
+        "Kharif": 324.4,
+        "Rabi": 537.7,
+        "Whole Year": 925.0
+      },
+      "PONDICHERRY": {
+        "Autumn": 480.0,
+        "Kharif": 318.3,
+        "Rabi": 489.5,
+        "Summer": 130.2,
+        "Whole Year": 925.0,
+        "Winter": 356.6
+      },
+      "YANAM": {
+        "Autumn": 480.0,
+        "Kharif": 318.3,
+        "Rabi": 465.8,
+        "Summer": 130.2,
+        "Whole Year": 925.0,
+        "Winter": 356.6
+      }
+    },
+    "Punjab": {
+      "AMRITSAR": {
+        "Kharif": 436.5,
+        "Rabi": 54.9,
+        "Whole Year": 545.7
+      },
+      "BARNALA": {
+        "Kharif": 459.0,
+        "Rabi": 40.8,
+        "Whole Year": 470.2
+      },
+      "BATHINDA": {
+        "Kharif": 432.6,
+        "Rabi": 50.1,
+        "Whole Year": 618.8
+      },
+      "FARIDKOT": {
+        "Kharif": 436.5,
+        "Rabi": 54.9,
+        "Whole Year": 596.0
+      },
+      "FATEHGARH SAHIB": {
+        "Kharif": 432.6,
+        "Rabi": 54.9,
+        "Whole Year": 489.8
+      },
+      "FAZILKA": {
+        "Kharif": 265.9,
+        "Rabi": 62.6,
+        "Whole Year": 436.2
+      },
+      "FIROZEPUR": {
+        "Kharif": 432.6,
+        "Rabi": 49.8,
+        "Whole Year": 551.2
+      },
+      "GURDASPUR": {
+        "Kharif": 436.5,
+        "Rabi": 50.1,
+        "Whole Year": 489.8
+      },
+      "HOSHIARPUR": {
+        "Kharif": 434.6,
+        "Rabi": 50.1,
+        "Whole Year": 489.8
+      },
+      "JALANDHAR": {
+        "Kharif": 432.6,
+        "Rabi": 52.5,
+        "Whole Year": 533.6
+      },
+      "KAPURTHALA": {
+        "Kharif": 434.6,
+        "Rabi": 54.9,
+        "Whole Year": 533.6
+      },
+      "LUDHIANA": {
+        "Kharif": 436.5,
+        "Rabi": 52.5,
+        "Whole Year": 545.7
+      },
+      "MANSA": {
+        "Kharif": 434.6,
+        "Rabi": 50.1,
+        "Whole Year": 588.6
+      },
+      "MOGA": {
+        "Kharif": 432.6,
+        "Rabi": 54.9,
+        "Whole Year": 639.7
+      },
+      "MUKTSAR": {
+        "Kharif": 398.2,
+        "Rabi": 54.9,
+        "Whole Year": 596.0
+      },
+      "NAWANSHAHR": {
+        "Kharif": 436.5,
+        "Rabi": 54.9,
+        "Whole Year": 489.8
+      },
+      "PATHANKOT": {
+        "Kharif": 265.9,
+        "Rabi": 56.4,
+        "Whole Year": 458.2
+      },
+      "PATIALA": {
+        "Kharif": 432.6,
+        "Rabi": 54.9,
+        "Whole Year": 533.6
+      },
+      "RUPNAGAR": {
+        "Kharif": 432.6,
+        "Rabi": 54.9,
+        "Whole Year": 489.8
+      },
+      "S": {
+        "Kharif": 436.5,
+        "Rabi": 41.9,
+        "Whole Year": 403.8
+      },
+      "SANGRUR": {
+        "Kharif": 432.6,
+        "Rabi": 50.1,
+        "Whole Year": 557.7
+      },
+      "TARN TARAN": {
+        "Kharif": 436.5,
+        "Rabi": 41.9,
+        "Whole Year": 533.6
+      }
+    },
+    "Rajasthan": {
+      "AJMER": {
+        "Kharif": 440.4,
+        "Rabi": 22.4,
+        "Whole Year": 468.4
+      },
+      "ALWAR": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 468.4
+      },
+      "BANSWARA": {
+        "Kharif": 406.0,
+        "Rabi": 20.6,
+        "Whole Year": 453.6
+      },
+      "BARAN": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 438.8
+      },
+      "BARMER": {
+        "Kharif": 440.4,
+        "Rabi": 22.4,
+        "Whole Year": 468.4
+      },
+      "BHARATPUR": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 438.8
+      },
+      "BHILWARA": {
+        "Kharif": 440.4,
+        "Rabi": 20.6,
+        "Whole Year": 468.4
+      },
+      "BIKANER": {
+        "Kharif": 440.4,
+        "Rabi": 20.6,
+        "Whole Year": 468.4
+      },
+      "BUNDI": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 453.6
+      },
+      "CHITTORGARH": {
+        "Kharif": 406.0,
+        "Rabi": 21.5,
+        "Whole Year": 468.4
+      },
+      "CHURU": {
+        "Kharif": 423.2,
+        "Rabi": 22.4,
+        "Whole Year": 436.9
+      },
+      "DAUSA": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 453.6
+      },
+      "DHOLPUR": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 468.4
+      },
+      "DUNGARPUR": {
+        "Kharif": 406.0,
+        "Rabi": 20.6,
+        "Whole Year": 468.4
+      },
+      "GANGANAGAR": {
+        "Kharif": 406.0,
+        "Rabi": 20.6,
+        "Whole Year": 468.4
+      },
+      "HANUMANGARH": {
+        "Kharif": 406.0,
+        "Rabi": 20.6,
+        "Whole Year": 468.4
+      },
+      "JAIPUR": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 438.8
+      },
+      "JAISALMER": {
+        "Kharif": 440.4,
+        "Rabi": 21.5,
+        "Whole Year": 478.3
+      },
+      "JALORE": {
+        "Kharif": 423.2,
+        "Rabi": 22.4,
+        "Whole Year": 468.4
+      },
+      "JHALAWAR": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 468.4
+      },
+      "JHUNJHUNU": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 468.4
+      },
+      "JODHPUR": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 468.4
+      },
+      "KARAULI": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 468.4
+      },
+      "KOTA": {
+        "Kharif": 423.2,
+        "Rabi": 22.4,
+        "Whole Year": 453.6
+      },
+      "NAGAUR": {
+        "Kharif": 406.0,
+        "Rabi": 21.5,
+        "Whole Year": 468.4
+      },
+      "PALI": {
+        "Kharif": 440.4,
+        "Rabi": 22.4,
+        "Whole Year": 468.4
+      },
+      "PRATAPGARH": {
+        "Kharif": 485.8,
+        "Rabi": 15.4,
+        "Whole Year": 507.0
+      },
+      "RAJSAMAND": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 468.4
+      },
+      "SAWAI MADHOPUR": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 438.8
+      },
+      "SIKAR": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 468.4
+      },
+      "SIROHI": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 453.6
+      },
+      "TONK": {
+        "Kharif": 406.0,
+        "Rabi": 22.4,
+        "Whole Year": 438.8
+      },
+      "UDAIPUR": {
+        "Kharif": 406.0,
+        "Rabi": 21.5,
+        "Whole Year": 438.8
+      }
+    },
+    "Sikkim": {
+      "EAST DISTRICT": {
+        "Kharif": 1939.3,
+        "Rabi": 184.3,
+        "Whole Year": 2726.1
+      },
+      "NORTH DISTRICT": {
+        "Kharif": 1939.3,
+        "Rabi": 184.3,
+        "Whole Year": 2820.1
+      },
+      "SOUTH DISTRICT": {
+        "Kharif": 1939.3,
+        "Rabi": 203.6,
+        "Whole Year": 2820.1
+      },
+      "WEST DISTRICT": {
+        "Kharif": 1939.3,
+        "Rabi": 184.3,
+        "Whole Year": 2820.1
+      }
+    },
+    "Tamil Nadu": {
+      "ARIYALUR": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 934.4
+      },
+      "COIMBATORE": {
+        "Kharif": 318.3,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "CUDDALORE": {
+        "Kharif": 318.3,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "DHARMAPURI": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "DINDIGUL": {
+        "Kharif": 318.3,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "ERODE": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "KANCHIPURAM": {
+        "Kharif": 318.3,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "KANNIYAKUMARI": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "KARUR": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "KRISHNAGIRI": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "MADURAI": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "NAGAPATTINAM": {
+        "Kharif": 321.5,
+        "Rabi": 328.2,
+        "Whole Year": 968.8
+      },
+      "NAMAKKAL": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "PERAMBALUR": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "PUDUKKOTTAI": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "RAMANATHAPURAM": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "SALEM": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "SIVAGANGA": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "THANJAVUR": {
+        "Kharif": 321.5,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "THE NILGIRIS": {
+        "Kharif": 321.5,
+        "Rabi": 442.6,
+        "Whole Year": 934.4
+      },
+      "THENI": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "THIRUVALLUR": {
+        "Kharif": 321.5,
+        "Rabi": 442.6,
+        "Whole Year": 934.4
+      },
+      "THIRUVARUR": {
+        "Kharif": 315.1,
+        "Rabi": 385.4,
+        "Whole Year": 968.8
+      },
+      "THOOTHUKUDI": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "TIRUCHIRAPPALLI": {
+        "Kharif": 318.3,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "TIRUNELVELI": {
+        "Kharif": 321.5,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "TIRUPPUR": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 934.4
+      },
+      "TIRUVANNAMALAI": {
+        "Kharif": 321.5,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "VELLORE": {
+        "Kharif": 315.1,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "VILLUPURAM": {
+        "Kharif": 321.5,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      },
+      "VIRUDHUNAGAR": {
+        "Kharif": 318.3,
+        "Rabi": 442.6,
+        "Whole Year": 968.8
+      }
+    },
+    "Telangana": {
+      "ADILABAD": {
+        "Kharif": 498.5,
+        "Rabi": 58.8,
+        "Whole Year": 853.3
+      },
+      "KARIMNAGAR": {
+        "Kharif": 498.5,
+        "Rabi": 172.0,
+        "Whole Year": 1021.0
+      },
+      "KHAMMAM": {
+        "Kharif": 949.2,
+        "Rabi": 172.0,
+        "Whole Year": 1021.0
+      },
+      "MAHBUBNAGAR": {
+        "Kharif": 498.5,
+        "Rabi": 58.8,
+        "Whole Year": 1021.0
+      },
+      "MEDAK": {
+        "Kharif": 723.8,
+        "Rabi": 58.8,
+        "Whole Year": 1021.0
+      },
+      "NALGONDA": {
+        "Kharif": 723.8,
+        "Rabi": 285.1,
+        "Whole Year": 1021.0
+      },
+      "NIZAMABAD": {
+        "Kharif": 949.2,
+        "Rabi": 58.8,
+        "Whole Year": 1021.0
+      },
+      "RANGAREDDI": {
+        "Kharif": 498.5,
+        "Rabi": 58.8,
+        "Whole Year": 1021.0
+      },
+      "WARANGAL": {
+        "Kharif": 723.8,
+        "Rabi": 58.8,
+        "Whole Year": 1021.0
+      }
+    },
+    "Tripura": {
+      "DHALAI": {
+        "Kharif": 1122.6,
+        "Rabi": 192.8,
+        "Whole Year": 1962.9
+      },
+      "GOMATI": {
+        "Kharif": 1122.6,
+        "Rabi": 133.0,
+        "Whole Year": 1599.9
+      },
+      "KHOWAI": {
+        "Kharif": 1122.6,
+        "Rabi": 133.0,
+        "Whole Year": 1599.9
+      },
+      "NORTH TRIPURA": {
+        "Kharif": 1122.6,
+        "Rabi": 192.8,
+        "Whole Year": 1962.9
+      },
+      "SEPAHIJALA": {
+        "Kharif": 1122.6,
+        "Rabi": 133.0,
+        "Whole Year": 1599.9
+      },
+      "SOUTH TRIPURA": {
+        "Kharif": 1122.6,
+        "Rabi": 192.8,
+        "Whole Year": 1962.9
+      },
+      "UNAKOTI": {
+        "Kharif": 1122.6,
+        "Rabi": 133.0,
+        "Whole Year": 1599.9
+      },
+      "WEST TRIPURA": {
+        "Kharif": 1122.6,
+        "Rabi": 192.8,
+        "Whole Year": 1962.9
+      }
+    },
+    "Uttar Pradesh": {
+      "AGRA": {
+        "Kharif": 722.6,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "ALIGARH": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "ALLAHABAD": {
+        "Kharif": 722.6,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "ALMORA": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Whole Year": 816.4
+      },
+      "AMBEDKAR NAGAR": {
+        "Kharif": 700.0,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "AMETHI": {
+        "Kharif": 737.4,
+        "Rabi": 37.5,
+        "Summer": 21.8
+      },
+      "AMROHA": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 33.7,
+        "Whole Year": 790.4
+      },
+      "AURAIYA": {
+        "Kharif": 722.6,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 774.8
+      },
+      "AZAMGARH": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "BAGESHWAR": {
+        "Kharif": 677.4,
+        "Rabi": 72.4,
+        "Whole Year": 870.0
+      },
+      "BAGHPAT": {
+        "Kharif": 700.0,
+        "Rabi": 61.9,
+        "Summer": 33.7,
+        "Whole Year": 790.4
+      },
+      "BAHRAICH": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 782.6
+      },
+      "BALLIA": {
+        "Kharif": 700.0,
+        "Rabi": 52.7,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "BALRAMPUR": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 33.7,
+        "Whole Year": 790.4
+      },
+      "BANDA": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 33.2,
+        "Whole Year": 790.4
+      },
+      "BARABANKI": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 33.7,
+        "Whole Year": 790.4
+      },
+      "BAREILLY": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 33.7,
+        "Whole Year": 790.4
+      },
+      "BASTI": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "BIJNOR": {
+        "Kharif": 700.0,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 782.6
+      },
+      "BUDAUN": {
+        "Kharif": 677.4,
+        "Rabi": 52.7,
+        "Summer": 33.7,
+        "Whole Year": 790.4
+      },
+      "BULANDSHAHR": {
+        "Kharif": 722.6,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "CHAMOLI": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Whole Year": 762.8
+      },
+      "CHAMPAWAT": {
+        "Kharif": 677.4,
+        "Rabi": 72.4,
+        "Whole Year": 870.0
+      },
+      "CHANDAULI": {
+        "Kharif": 722.6,
+        "Rabi": 61.9,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "CHITRAKOOT": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 35.3,
+        "Whole Year": 782.6
+      },
+      "DEHRADUN": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 37.0,
+        "Whole Year": 816.4
+      },
+      "DEORIA": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "ETAH": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "ETAWAH": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 32.8,
+        "Whole Year": 782.6
+      },
+      "FAIZABAD": {
+        "Kharif": 700.0,
+        "Rabi": 52.7,
+        "Summer": 32.8,
+        "Whole Year": 774.8
+      },
+      "FARRUKHABAD": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "FATEHPUR": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "FIROZABAD": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "GAUTAM BUDDHA NAGAR": {
+        "Kharif": 722.6,
+        "Rabi": 43.5,
+        "Summer": 33.7,
+        "Whole Year": 790.4
+      },
+      "GHAZIABAD": {
+        "Kharif": 722.6,
+        "Rabi": 61.9,
+        "Summer": 33.7,
+        "Whole Year": 790.4
+      },
+      "GHAZIPUR": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "GONDA": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 33.7,
+        "Whole Year": 790.4
+      },
+      "GORAKHPUR": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "HAMIRPUR": {
+        "Kharif": 722.6,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "HAPUR": {
+        "Kharif": 673.4,
+        "Rabi": 132.4,
+        "Summer": 10.0
+      },
+      "HARDOI": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "HARIDWAR": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 37.0,
+        "Whole Year": 816.4
+      },
+      "HATHRAS": {
+        "Kharif": 722.6,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "JALAUN": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 782.6
+      },
+      "JAUNPUR": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 33.7,
+        "Whole Year": 790.4
+      },
+      "JHANSI": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 33.7,
+        "Whole Year": 790.4
+      },
+      "KANNAUJ": {
+        "Kharif": 722.6,
+        "Rabi": 52.7,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "KANPUR DEHAT": {
+        "Kharif": 677.4,
+        "Rabi": 40.2,
+        "Summer": 32.8,
+        "Whole Year": 774.8
+      },
+      "KANPUR NAGAR": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 33.2,
+        "Whole Year": 790.4
+      },
+      "KASGANJ": {
+        "Kharif": 737.4,
+        "Rabi": 66.4,
+        "Summer": 32.8
+      },
+      "KAUSHAMBI": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "KHERI": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "KUSHI NAGAR": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "LALITPUR": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "LUCKNOW": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 33.2,
+        "Whole Year": 790.4
+      },
+      "MAHARAJGANJ": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "MAHOBA": {
+        "Kharif": 722.6,
+        "Rabi": 43.5,
+        "Summer": 37.0,
+        "Whole Year": 790.4
+      },
+      "MAINPURI": {
+        "Kharif": 700.0,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "MATHURA": {
+        "Kharif": 722.6,
+        "Rabi": 43.5,
+        "Summer": 33.7,
+        "Whole Year": 790.4
+      },
+      "MAU": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 32.8,
+        "Whole Year": 774.8
+      },
+      "MEERUT": {
+        "Kharif": 722.6,
+        "Rabi": 61.9,
+        "Summer": 33.2,
+        "Whole Year": 790.4
+      },
+      "MIRZAPUR": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "MORADABAD": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 33.2,
+        "Whole Year": 790.4
+      },
+      "MUZAFFARNAGAR": {
+        "Kharif": 722.6,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 774.8
+      },
+      "NAINITAL": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 37.0,
+        "Whole Year": 762.8
+      },
+      "PAURI GARHWAL": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Whole Year": 762.8
+      },
+      "PILIBHIT": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 774.8
+      },
+      "PITHORAGARH": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Whole Year": 762.8
+      },
+      "PRATAPGARH": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "RAE BARELI": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "RAMPUR": {
+        "Kharif": 722.6,
+        "Rabi": 43.5,
+        "Summer": 33.7,
+        "Whole Year": 790.4
+      },
+      "RUDRA PRAYAG": {
+        "Kharif": 677.4,
+        "Rabi": 72.4,
+        "Whole Year": 870.0
+      },
+      "SAHARANPUR": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "SAMBHAL": {
+        "Kharif": 673.4,
+        "Rabi": 132.4,
+        "Summer": 10.0
+      },
+      "SANT KABEER NAGAR": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 33.7,
+        "Whole Year": 782.6
+      },
+      "SANT RAVIDAS NAGAR": {
+        "Kharif": 722.6,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "SHAHJAHANPUR": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "SHAMLI": {
+        "Kharif": 673.4,
+        "Rabi": 132.4,
+        "Summer": 10.0
+      },
+      "SHRAVASTI": {
+        "Kharif": 722.6,
+        "Rabi": 52.7,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "SIDDHARTH NAGAR": {
+        "Kharif": 722.6,
+        "Rabi": 61.9,
+        "Summer": 33.7,
+        "Whole Year": 782.6
+      },
+      "SITAPUR": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 33.2,
+        "Whole Year": 790.4
+      },
+      "SONBHADRA": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "SULTANPUR": {
+        "Kharif": 677.4,
+        "Rabi": 52.7,
+        "Summer": 33.7,
+        "Whole Year": 790.4
+      },
+      "TEHRI GARHWAL": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Whole Year": 816.4
+      },
+      "UDAM SINGH NAGAR": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 37.0,
+        "Whole Year": 762.8
+      },
+      "UNNAO": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      },
+      "UTTAR KASHI": {
+        "Kharif": 677.4,
+        "Rabi": 43.5,
+        "Whole Year": 816.4
+      },
+      "VARANASI": {
+        "Kharif": 677.4,
+        "Rabi": 61.9,
+        "Summer": 32.8,
+        "Whole Year": 790.4
+      }
+    },
+    "Uttarakhand": {
+      "ALMORA": {
+        "Kharif": 1233.3,
+        "Rabi": 123.7,
+        "Whole Year": 1469.3
+      },
+      "BAGESHWAR": {
+        "Kharif": 1233.3,
+        "Rabi": 123.7,
+        "Whole Year": 1469.3
+      },
+      "CHAMOLI": {
+        "Kharif": 1233.3,
+        "Rabi": 123.7,
+        "Whole Year": 1469.3
+      },
+      "CHAMPAWAT": {
+        "Kharif": 1233.3,
+        "Rabi": 123.7,
+        "Summer": 101.0,
+        "Whole Year": 1469.3
+      },
+      "DEHRADUN": {
+        "Kharif": 1233.3,
+        "Rabi": 123.7,
+        "Summer": 88.1,
+        "Whole Year": 1469.3
+      },
+      "HARIDWAR": {
+        "Kharif": 1233.3,
+        "Rabi": 109.9,
+        "Summer": 144.0,
+        "Whole Year": 1526.8
+      },
+      "NAINITAL": {
+        "Kharif": 1233.3,
+        "Rabi": 109.9,
+        "Summer": 114.0,
+        "Whole Year": 1469.3
+      },
+      "PAURI GARHWAL": {
+        "Kharif": 1233.3,
+        "Rabi": 123.7,
+        "Whole Year": 1469.3
+      },
+      "PITHORAGARH": {
+        "Kharif": 1233.3,
+        "Rabi": 123.7,
+        "Summer": 173.9,
+        "Whole Year": 1469.3
+      },
+      "RUDRA PRAYAG": {
+        "Kharif": 1233.3,
+        "Rabi": 123.7,
+        "Whole Year": 1460.6
+      },
+      "TEHRI GARHWAL": {
+        "Kharif": 1233.3,
+        "Rabi": 123.7,
+        "Whole Year": 1469.3
+      },
+      "UDAM SINGH NAGAR": {
+        "Kharif": 1233.3,
+        "Rabi": 123.7,
+        "Summer": 114.0,
+        "Whole Year": 1584.4
+      },
+      "UTTAR KASHI": {
+        "Kharif": 1233.3,
+        "Rabi": 123.7,
+        "Whole Year": 1469.3
+      }
+    },
+    "West Bengal": {
+      "24 PARAGANAS NORTH": {
+        "Autumn": 837.5,
+        "Kharif": 1545.8,
+        "Rabi": 173.7,
+        "Summer": 340.1,
+        "Whole Year": 2146.0,
+        "Winter": 48.6
+      },
+      "24 PARAGANAS SOUTH": {
+        "Autumn": 832.6,
+        "Kharif": 1545.8,
+        "Rabi": 183.2,
+        "Summer": 340.1,
+        "Whole Year": 2146.0,
+        "Winter": 48.6
+      },
+      "BANKURA": {
+        "Autumn": 820.8,
+        "Kharif": 1545.8,
+        "Rabi": 183.2,
+        "Summer": 340.1,
+        "Whole Year": 2146.0,
+        "Winter": 46.0
+      },
+      "BIRBHUM": {
+        "Autumn": 826.8,
+        "Kharif": 1545.8,
+        "Rabi": 183.2,
+        "Summer": 354.5,
+        "Whole Year": 2146.0,
+        "Winter": 48.6
+      },
+      "COOCHBEHAR": {
+        "Autumn": 819.0,
+        "Kharif": 1545.8,
+        "Rabi": 173.7,
+        "Summer": 354.5,
+        "Whole Year": 2137.1,
+        "Winter": 46.0
+      },
+      "DARJEELING": {
+        "Autumn": 817.0,
+        "Kharif": 1545.8,
+        "Rabi": 173.7,
+        "Summer": 340.1,
+        "Whole Year": 2146.0,
+        "Winter": 46.0
+      },
+      "DINAJPUR DAKSHIN": {
+        "Autumn": 832.6,
+        "Kharif": 1545.8,
+        "Rabi": 183.2,
+        "Summer": 354.5,
+        "Whole Year": 2146.0,
+        "Winter": 48.6
+      },
+      "DINAJPUR UTTAR": {
+        "Autumn": 820.8,
+        "Kharif": 1545.8,
+        "Rabi": 173.7,
+        "Summer": 354.5,
+        "Whole Year": 2137.1,
+        "Winter": 46.0
+      },
+      "HOOGHLY": {
+        "Autumn": 837.5,
+        "Kharif": 1545.8,
+        "Rabi": 173.7,
+        "Summer": 338.8,
+        "Whole Year": 2146.0,
+        "Winter": 48.6
+      },
+      "HOWRAH": {
+        "Autumn": 837.5,
+        "Kharif": 1524.8,
+        "Rabi": 183.2,
+        "Summer": 340.1,
+        "Whole Year": 2146.0,
+        "Winter": 48.6
+      },
+      "JALPAIGURI": {
+        "Autumn": 817.0,
+        "Kharif": 1545.8,
+        "Rabi": 173.7,
+        "Summer": 340.1,
+        "Whole Year": 2137.1,
+        "Winter": 46.0
+      },
+      "MALDAH": {
+        "Autumn": 820.8,
+        "Kharif": 1545.8,
+        "Rabi": 183.2,
+        "Summer": 340.1,
+        "Whole Year": 2137.1,
+        "Winter": 46.0
+      },
+      "MEDINIPUR EAST": {
+        "Autumn": 820.8,
+        "Kharif": 1524.8,
+        "Rabi": 183.2,
+        "Summer": 354.5,
+        "Whole Year": 2146.0,
+        "Winter": 54.4
+      },
+      "MEDINIPUR WEST": {
+        "Autumn": 820.8,
+        "Kharif": 1545.8,
+        "Rabi": 173.7,
+        "Summer": 340.1,
+        "Whole Year": 2146.0,
+        "Winter": 46.0
+      },
+      "MURSHIDABAD": {
+        "Autumn": 820.8,
+        "Kharif": 1545.8,
+        "Rabi": 178.4,
+        "Summer": 340.1,
+        "Whole Year": 2146.0,
+        "Winter": 46.0
+      },
+      "NADIA": {
+        "Autumn": 820.8,
+        "Kharif": 1545.8,
+        "Rabi": 183.2,
+        "Summer": 340.1,
+        "Whole Year": 2128.2,
+        "Winter": 46.0
+      },
+      "PURBA BARDHAMAN": {
+        "Autumn": 826.8,
+        "Kharif": 1545.8,
+        "Rabi": 183.2,
+        "Summer": 340.1,
+        "Whole Year": 2146.0,
+        "Winter": 48.6
+      },
+      "PURULIA": {
+        "Autumn": 815.6,
+        "Kharif": 1545.8,
+        "Rabi": 183.2,
+        "Summer": 340.1,
+        "Whole Year": 2128.2,
+        "Winter": 46.0
+      }
+    }
+  },
+  "state_rainfall_lookup": {
+    "Andaman and Nicobar Islands": {
+      "Autumn": 1226.5,
+      "Kharif": 1244.2,
+      "Rabi": 860.5,
+      "Summer": 626.2,
+      "Whole Year": 2508.1
+    },
+    "Andhra Pradesh": {
+      "Kharif": 488.9,
+      "Rabi": 249.8,
+      "Whole Year": 886.3
+    },
+    "Arunachal Pradesh": {
+      "Kharif": 1583.7,
+      "Rabi": 251.0,
+      "Whole Year": 2401.3
+    },
+    "Assam": {
+      "Autumn": 788.5,
+      "Kharif": 1604.7,
+      "Rabi": 158.6,
+      "Summer": 503.5,
+      "Whole Year": 2321.3,
+      "Winter": 49.1
+    },
+    "Bihar": {
+      "Autumn": 515.7,
+      "Kharif": 1047.7,
+      "Rabi": 75.4,
+      "Summer": 88.3,
+      "Whole Year": 1303.7,
+      "Winter": 27.2
+    },
+    "Chandigarh": {
+      "Kharif": 339.0,
+      "Rabi": 48.6,
+      "Whole Year": 471.8
+    },
+    "Chhattisgarh": {
+      "Kharif": 1104.8,
+      "Rabi": 105.9,
+      "Summer": 56.0,
+      "Whole Year": 1243.4
+    },
+    "Dadra and Nagar Haveli": {
+      "Kharif": 967.8,
+      "Rabi": 12.5,
+      "Winter": 1.2
+    },
+    "Daman and Diu": {
+      "Kharif": 558.5
+    },
+    "Delhi": {
+      "Kharif": 357.5,
+      "Rabi": 49.6,
+      "Whole Year": 471.8
+    },
+    "Goa": {
+      "Kharif": 2855.5,
+      "Rabi": 132.6,
+      "Whole Year": 3051.6
+    },
+    "Gujarat": {
+      "Kharif": 738.4,
+      "Rabi": 11.3,
+      "Summer": 1.1,
+      "Whole Year": 814.4
+    },
+    "Haryana": {
+      "Kharif": 357.5,
+      "Rabi": 48.6,
+      "Whole Year": 446.5
+    },
+    "Himachal Pradesh": {
+      "Kharif": 732.8,
+      "Rabi": 196.6,
+      "Whole Year": 1102.5
+    },
+    "Jammu and Kashmir": {
+      "Kharif": 520.6,
+      "Rabi": 311.1,
+      "Whole Year": 989.3
+    },
+    "Jharkhand": {
+      "Autumn": 613.3,
+      "Kharif": 937.2,
+      "Rabi": 103.5,
+      "Whole Year": 1156.6,
+      "Winter": 22.2
+    },
+    "Karnataka": {
+      "Kharif": 618.9,
+      "Rabi": 177.3,
+      "Summer": 133.8,
+      "Whole Year": 977.1
+    },
+    "Kerala": {
+      "Autumn": 983.2,
+      "Kharif": 1869.3,
+      "Summer": 362.0,
+      "Whole Year": 2911.3,
+      "Winter": 215.9
+    },
+    "Madhya Pradesh": {
+      "Kharif": 879.4,
+      "Rabi": 53.3,
+      "Whole Year": 925.6
+    },
+    "Maharashtra": {
+      "Autumn": 594.1,
+      "Kharif": 1273.2,
+      "Rabi": 94.6,
+      "Summer": 19.9,
+      "Whole Year": 1321.6
+    },
+    "Manipur": {
+      "Autumn": 688.2,
+      "Kharif": 1122.6,
+      "Rabi": 149.4,
+      "Summer": 445.7,
+      "Whole Year": 1960.8,
+      "Winter": 106.5
+    },
+    "Meghalaya": {
+      "Autumn": 782.0,
+      "Kharif": 1604.7,
+      "Rabi": 156.1,
+      "Summer": 472.5,
+      "Whole Year": 2498.7,
+      "Winter": 33.6
+    },
+    "Mizoram": {
+      "Autumn": 658.3,
+      "Kharif": 1234.0,
+      "Rabi": 192.8,
+      "Whole Year": 1815.0
+    },
+    "Nagaland": {
+      "Kharif": 1234.0,
+      "Rabi": 192.8,
+      "Whole Year": 1999.3
+    },
+    "Odisha": {
+      "Autumn": 755.3,
+      "Kharif": 1085.4,
+      "Rabi": 170.7,
+      "Summer": 113.4,
+      "Whole Year": 1337.6,
+      "Winter": 51.6
+    },
+    "Puducherry": {
+      "Autumn": 480.0,
+      "Kharif": 321.5,
+      "Rabi": 489.5,
+      "Summer": 130.2,
+      "Whole Year": 925.0,
+      "Winter": 356.6
+    },
+    "Punjab": {
+      "Kharif": 432.6,
+      "Rabi": 50.1,
+      "Whole Year": 533.6
+    },
+    "Rajasthan": {
+      "Kharif": 406.0,
+      "Rabi": 22.4,
+      "Whole Year": 468.4
+    },
+    "Sikkim": {
+      "Kharif": 1939.3,
+      "Rabi": 184.3,
+      "Whole Year": 2820.1
+    },
+    "Tamil Nadu": {
+      "Kharif": 315.1,
+      "Rabi": 442.6,
+      "Whole Year": 968.8
+    },
+    "Telangana": {
+      "Kharif": 498.5,
+      "Rabi": 58.8,
+      "Whole Year": 1021.0
+    },
+    "Tripura": {
+      "Kharif": 1122.6,
+      "Rabi": 155.9,
+      "Whole Year": 1962.9
+    },
+    "Uttar Pradesh": {
+      "Kharif": 677.4,
+      "Rabi": 43.5,
+      "Summer": 32.8,
+      "Whole Year": 790.4
+    },
+    "Uttarakhand": {
+      "Kharif": 1233.3,
+      "Rabi": 123.7,
+      "Summer": 114.0,
+      "Whole Year": 1469.3
+    },
+    "West Bengal": {
+      "Autumn": 820.8,
+      "Kharif": 1545.8,
+      "Rabi": 183.2,
+      "Summer": 340.1,
+      "Whole Year": 2146.0,
+      "Winter": 46.0
+    }
+  },
+  "crop_median_yield": {
+    "Arecanut": 1.084,
+    "Arhar/Tur": 0.749,
+    "Bajra": 1.052,
+    "Banana": 21.804,
+    "Barley": 1.68,
+    "Black pepper": 0.586,
+    "Cardamom": 0.078,
+    "Cashewnut": 0.395,
+    "Castor seed": 0.5,
+    "Coriander": 0.487,
+    "Cotton(lint)": 0.261,
+    "Cowpea(Lobia)": 0.418,
+    "Dry Ginger": 7.658,
+    "Dry chillies": 0.909,
+    "Garlic": 2.83,
+    "Ginger": 2.792,
+    "Gram": 0.818,
+    "Groundnut": 1.055,
+    "Guar seed": 0.812,
+    "Horse-gram": 0.402,
+    "Jowar": 0.962,
+    "Jute": 1.683,
+    "Khesari": 0.769,
+    "Linseed": 0.462,
+    "Maize": 1.776,
+    "Masoor": 0.698,
+    "Mesta": 0.9,
+    "Moong(Green Gram)": 0.429,
+    "Moth": 0.375,
+    "Niger seed": 0.29,
+    "Oilseeds total": 0.957,
+    "Onion": 10.14,
+    "Other Cereals": 0.752,
+    "Other Kharif pulses": 0.462,
+    "Other Rabi pulses": 0.556,
+    "Peas & beans (Pulses)": 0.938,
+    "Potato": 10.262,
+    "Ragi": 1.03,
+    "Rapeseed &Mustard": 0.737,
+    "Rice": 1.912,
+    "Safflower": 0.5,
+    "Sannhamp": 0.5,
+    "Sesamum": 0.335,
+    "Small millets": 0.582,
+    "Soyabean": 1.0,
+    "Sugarcane": 53.116,
+    "Sunflower": 0.816,
+    "Sweet potato": 8.134,
+    "Tapioca": 11.417,
+    "Tobacco": 1.124,
+    "Turmeric": 2.0,
+    "Urad": 0.473,
+    "Wheat": 1.9,
+    "other oilseeds": 0.5
+  },
+  "karnataka_crop_median_yield": {
+    "Arecanut": 1.399,
+    "Arhar/Tur": 0.47,
+    "Bajra": 0.711,
+    "Banana": 18.384,
+    "Black pepper": 2.4,
+    "Cardamom": 0.067,
+    "Cashewnut": 0.758,
+    "Castor seed": 0.817,
+    "Coriander": 0.176,
+    "Cotton(lint)": 0.292,
+    "Cowpea(Lobia)": 0.367,
+    "Dry chillies": 1.686,
+    "Garlic": 1.143,
+    "Ginger": 13.0,
+    "Gram": 0.528,
+    "Groundnut": 0.827,
+    "Horse-gram": 0.454,
+    "Jowar": 1.095,
+    "Linseed": 0.326,
+    "Maize": 2.835,
+    "Mesta": 0.27,
+    "Moong(Green Gram)": 0.25,
+    "Niger seed": 0.247,
+    "Onion": 6.6,
+    "Other Kharif pulses": 0.411,
+    "Other Rabi pulses": 0.218,
+    "Peas & beans (Pulses)": 2.102,
+    "Potato": 12.0,
+    "Ragi": 1.553,
+    "Rapeseed &Mustard": 0.274,
+    "Rice": 2.575,
+    "Safflower": 0.654,
+    "Sannhamp": 0.248,
+    "Sesamum": 0.467,
+    "Small millets": 0.517,
+    "Soyabean": 0.823,
+    "Sugarcane": 88.682,
+    "Sunflower": 0.565,
+    "Sweet potato": 6.636,
+    "Tapioca": 9.0,
+    "Tobacco": 0.707,
+    "Turmeric": 5.0,
+    "Urad": 0.361,
+    "Wheat": 0.88
+  },
+  "dataset_stats": {
+    "raw_crop_rows": 345407,
+    "duplicates_removed": 0,
+    "nuts_excluded": 2890,
+    "rows_outside_rainfall_years": 87862,
+    "outliers_removed": 2125,
+    "final_rows": 246513,
+    "karnataka_rows": 19529,
+    "unique_crops": 54,
+    "unique_states": 35,
+    "unique_districts": 662,
+    "year_min": 1997,
+    "year_max": 2014,
+    "seasons": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ]
+  },
+  "evaluation_summary": {
+    "Linear Regression": {
+      "temporal_split": {
+        "mae": 2.4181,
+        "rmse": 6.093,
+        "r2": 0.7675
+      },
+      "temporal_karnataka": {
+        "mae": 2.1769,
+        "rmse": 5.984,
+        "r2": 0.7899
+      },
+      "random_split": {
+        "mae": 2.2249,
+        "rmse": 6.0095,
+        "r2": 0.7555
+      },
+      "training_seconds": 1.27
+    },
+    "Decision Tree Regressor": {
+      "temporal_split": {
+        "mae": 1.2227,
+        "rmse": 4.2626,
+        "r2": 0.8862
+      },
+      "temporal_karnataka": {
+        "mae": 0.8873,
+        "rmse": 2.9239,
+        "r2": 0.9498
+      },
+      "random_split": {
+        "mae": 0.8433,
+        "rmse": 2.7964,
+        "r2": 0.9471
+      },
+      "training_seconds": 2.04
+    },
+    "Random Forest Regressor": {
+      "temporal_split": {
+        "mae": 1.1513,
+        "rmse": 3.8512,
+        "r2": 0.9071
+      },
+      "temporal_karnataka": {
+        "mae": 0.811,
+        "rmse": 2.5469,
+        "r2": 0.9619
+      },
+      "random_split": {
+        "mae": 0.7773,
+        "rmse": 2.5936,
+        "r2": 0.9545
+      },
+      "training_seconds": 15.88
+    }
+  }
+}

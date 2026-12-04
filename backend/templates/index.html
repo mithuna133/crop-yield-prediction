@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartCrop Yield — Crop Yield Prediction</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}" />
+</head>
+<body>
+  <!-- Top Navigation Header -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">🌱</div>
+        <div>
+          <h1>Crop Yield Prediction</h1>
+          <p class="subtitle">Smart Agriculture Using Machine Learning • India &amp; Karnataka</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <span id="healthBadge" class="status-pill status-loading">
+          <span class="dot"></span>
+          <span id="healthText">Checking ML API...</span>
+        </span>
+
+        <div id="authControls" class="auth-controls">
+          <button id="openAuthBtn" type="button" class="btn btn-outline btn-sm">Sign In / Register</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Global Error / Info Banner -->
+    <div id="globalAlert" class="alert hidden" role="alert"></div>
+
+    <!-- Main 2-Column Responsive Workspace -->
+    <div class="workspace-grid">
+      <!-- Left Column: Prediction Form -->
+      <section class="card form-card" aria-labelledby="formHeading">
+        <div class="card-header">
+          <div>
+            <h2 id="formHeading">Crop Yield Prediction Form</h2>
+            <p class="card-desc">Enter crop, location, rainfall, and cultivated land area to estimate yield and total harvest production.</p>
+          </div>
+        </div>
+
+        <div class="info-banner">
+          <strong>Model Inputs Notice:</strong> Predictions run on the existing trained
+          <span id="modelNameLabel">Random Forest Regressor</span> using <strong>Crop, State, District, Season, Reference Year, and IMD Seasonal Rainfall</strong>.
+          Soil type, temperature, and humidity are not in the underlying Government of India / IMD datasets and are not requested or fabricated.
+        </div>
+
+        <form id="predictionForm" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="cropSelect">Crop Type <span class="req">*</span></label>
+              <select id="cropSelect" name="crop" required disabled>
+                <option value="">Loading crops...</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="seasonSelect">Growing Season <span class="req">*</span></label>
+              <select id="seasonSelect" name="season" required disabled>
+                <option value="">Loading seasons...</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="stateSelect">State <span class="req">*</span></label>
+              <select id="stateSelect" name="state" required disabled>
+                <option value="">Loading states...</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="districtSelect">District <span class="req">*</span></label>
+              <select id="districtSelect" name="district" required disabled>
+                <option value="">Loading districts...</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="rainfallInput">
+                Seasonal Rainfall (mm)
+                <span id="histRainBadge" class="hint-badge hidden"></span>
+              </label>
+              <input
+                id="rainfallInput"
+                name="rainfall_mm"
+                type="number"
+                step="0.1"
+                min="0"
+                max="15000"
+                placeholder="e.g. 520.0"
+              />
+              <small class="field-help">Auto-filled from IMD historical median for the selected location &amp; season.</small>
+            </div>
+
+            <div class="form-group">
+              <label for="yearInput">Reference Crop Year</label>
+              <input
+                id="yearInput"
+                name="year"
+                type="number"
+                min="1990"
+                max="2035"
+                value="2014"
+              />
+              <small id="yearHelp" class="field-help">Trained on 1997–2014 records (default: 2014).</small>
+            </div>
+
+            <div class="form-group">
+              <label for="areaInput">Land Area <span class="req">*</span></label>
+              <input
+                id="areaInput"
+                name="area"
+                type="number"
+                step="0.01"
+                min="0.01"
+                max="100000"
+                value="2.0"
+                required
+              />
+              <small id="areaConvertedText" class="field-help accent-text"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="areaUnitSelect">Area Unit <span class="req">*</span></label>
+              <select id="areaUnitSelect" name="area_unit" required>
+                <option value="acres" selected>Acres (1 acre = 0.404686 ha)</option>
+                <option value="hectares">Hectares (ha)</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="formError" class="form-error hidden" role="alert"></div>
+
+          <button id="predictBtn" type="submit" class="btn btn-primary btn-lg" disabled>
+            <span id="predictSpinner" class="spinner hidden" aria-hidden="true"></span>
+            <span id="predictBtnText">Predict Crop Yield</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Right Column: Prediction Output & Benchmarks -->
+      <section class="card result-card" aria-labelledby="resultHeading">
+        <div class="card-header">
+          <div>
+            <h2 id="resultHeading">Prediction Output</h2>
+            <p class="card-desc">Estimated yield per hectare, total expected production, and regional benchmark.</p>
+          </div>
+        </div>
+
+        <!-- Empty State before first prediction -->
+        <div id="resultPlaceholder" class="result-placeholder">
+          <div class="placeholder-icon" aria-hidden="true">🌾</div>
+          <h3>Ready to Estimate Yield</h3>
+          <p>Choose your crop, Karnataka or Indian district, season, and farm area on the left, then click <strong>Predict Crop Yield</strong>.</p>
+
+          <div class="quick-medians">
+            <h4>Karnataka Historical Crop Medians</h4>
+            <div id="priorityMediansGrid" class="medians-grid"></div>
+          </div>
+        </div>
+
+        <!-- Live Result Panel -->
+        <div id="resultContent" class="hidden">
+          <div class="result-hero">
+            <div class="result-title-row">
+              <span id="resCropBadge" class="crop-pill">Crop</span>
+              <span id="resLocationText" class="location-label">Location</span>
+            </div>
+            <div class="metrics-row">
+              <div class="metric-box">
+                <span class="metric-label">Predicted Yield</span>
+                <span id="resYieldValue" class="metric-value">--</span>
+                <span class="metric-unit">tonnes / hectare</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label">Est. Total Production</span>
+                <span id="resProductionValue" class="metric-value">--</span>
+                <span class="metric-unit">tonnes total</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="breakdown-box">
+            <h4>Calculation Breakdown</h4>
+            <dl class="breakdown-list">
+              <div><dt>Input Land Area</dt><dd id="resAreaInput">--</dd></div>
+              <div><dt>Converted Area</dt><dd id="resAreaHectares">--</dd></div>
+              <div><dt>Production Formula</dt><dd id="resFormula">--</dd></div>
+              <div><dt>Seasonal Rainfall Used</dt><dd id="resRainfall">--</dd></div>
+              <div><dt>ML Model</dt><dd id="resModelName">--</dd></div>
+              <div><dt>Prediction Date</dt><dd id="resDate">--</dd></div>
+            </dl>
+          </div>
+
+          <div class="chart-box">
+            <h4>Yield Benchmark Comparison (tonnes / ha)</h4>
+            <div id="benchmarkBars" class="benchmark-bars"></div>
+          </div>
+
+          <div class="advisory-box">
+            <h4>Agricultural Notes &amp; Estimate Disclaimer</h4>
+            <ul id="resAdvisories"></ul>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Prediction History Table -->
+    <section class="card history-card" aria-labelledby="historyHeading">
+      <div class="card-header history-header">
+        <div>
+          <h2 id="historyHeading">Saved Prediction History</h2>
+          <p class="card-desc">Recent crop yield predictions stored in your SQLite farmer record.</p>
+        </div>
+        <div class="history-tools">
+          <input
+            id="historySearch"
+            type="search"
+            placeholder="Filter by crop, district, season..."
+            aria-label="Filter prediction history"
+          />
+          <button id="refreshHistoryBtn" type="button" class="btn btn-outline btn-sm">Refresh</button>
+        </div>
+      </div>
+
+      <div id="historyEmpty" class="history-empty">
+        No saved predictions yet. Submit a prediction above to record it here.
+      </div>
+
+      <div id="historyTableWrap" class="table-responsive hidden">
+        <table class="history-table">
+          <thead>
+            <tr>
+              <th>Crop</th>
+              <th>Location</th>
+              <th>Season</th>
+              <th>Area (ha)</th>
+              <th>Predicted Yield</th>
+              <th>Total Production</th>
+              <th>Date</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="historyBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Authentication Modal (Login / Register) -->
+  <div id="authModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-backdrop" id="authBackdrop"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="authModalTitle">Farmer Account</h3>
+        <button id="closeAuthBtn" type="button" class="icon-btn" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="tabs">
+        <button id="tabLogin" type="button" class="tab-btn active">Login</button>
+        <button id="tabRegister" type="button" class="tab-btn">Register</button>
+      </div>
+
+      <form id="authForm" novalidate>
+        <div id="nameGroup" class="form-group hidden">
+          <label for="authName">Farmer Name</label>
+          <input id="authName" type="text" placeholder="e.g. Ramesh Gowda" />
+        </div>
+        <div class="form-group">
+          <label for="authEmail">Email Address</label>
+          <input id="authEmail" type="email" placeholder="farmer@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="authPassword">Password</label>
+          <input id="authPassword" type="password" placeholder="At least 6 characters" required />
+        </div>
+
+        <div id="authError" class="form-error hidden"></div>
+
+        <button id="authSubmitBtn" type="submit" class="btn btn-primary">
+          <span id="authSpinner" class="spinner hidden"></span>
+          <span id="authSubmitText">Login</span>
+        </button>
+
+        <button id="demoLoginBtn" type="button" class="btn btn-outline" style="margin-top: 10px; width: 100%;">
+          Continue as Demo Farmer
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

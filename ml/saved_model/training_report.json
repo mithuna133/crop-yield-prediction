@@ -1,0 +1,93 @@
+{
+  "dataset_stats": {
+    "raw_crop_rows": 345407,
+    "duplicates_removed": 0,
+    "nuts_excluded": 2890,
+    "rows_outside_rainfall_years": 87862,
+    "outliers_removed": 2125,
+    "final_rows": 246513,
+    "karnataka_rows": 19529,
+    "unique_crops": 54,
+    "unique_states": 35,
+    "unique_districts": 662,
+    "year_min": 1997,
+    "year_max": 2014,
+    "seasons": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ]
+  },
+  "temporal_split_info": {
+    "train_years": "1997-2011",
+    "test_years": "2012-2014",
+    "train_rows": 201234,
+    "test_rows": 45279,
+    "karnataka_test_rows": 3754
+  },
+  "random_split_info": {
+    "train_rows": 197210,
+    "test_rows": 49303
+  },
+  "best_model": "Random Forest Regressor",
+  "model_size_mb": 10.67,
+  "models": {
+    "Linear Regression": {
+      "temporal_split": {
+        "mae": 2.4181,
+        "rmse": 6.093,
+        "r2": 0.7675
+      },
+      "temporal_karnataka": {
+        "mae": 2.1769,
+        "rmse": 5.984,
+        "r2": 0.7899
+      },
+      "random_split": {
+        "mae": 2.2249,
+        "rmse": 6.0095,
+        "r2": 0.7555
+      },
+      "training_seconds": 1.27
+    },
+    "Decision Tree Regressor": {
+      "temporal_split": {
+        "mae": 1.2227,
+        "rmse": 4.2626,
+        "r2": 0.8862
+      },
+      "temporal_karnataka": {
+        "mae": 0.8873,
+        "rmse": 2.9239,
+        "r2": 0.9498
+      },
+      "random_split": {
+        "mae": 0.8433,
+        "rmse": 2.7964,
+        "r2": 0.9471
+      },
+      "training_seconds": 2.04
+    },
+    "Random Forest Regressor": {
+      "temporal_split": {
+        "mae": 1.1513,
+        "rmse": 3.8512,
+        "r2": 0.9071
+      },
+      "temporal_karnataka": {
+        "mae": 0.811,
+        "rmse": 2.5469,
+        "r2": 0.9619
+      },
+      "random_split": {
+        "mae": 0.7773,
+        "rmse": 2.5936,
+        "r2": 0.9545
+      },
+      "training_seconds": 15.88
+    }
+  }
+}
