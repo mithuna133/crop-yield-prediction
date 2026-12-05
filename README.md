@@ -226,3 +226,4 @@ flutter test
 ## 16. Conclusion
 
 This project delivers a complete, verified, end-to-end **Crop Yield Prediction** system using genuine Indian agricultural and meteorological datasets, a Random Forest Regressor (`R² = 0.9619` on Karnataka temporal holdout), a secure Flask + SQLite REST backend, and a modern Flutter Android application.
+gunicorn>=21.2.0,<24.0.0
