@@ -41,5 +41,5 @@ class Config:
 
     CORS_ORIGINS: str = os.environ.get("CORS_ORIGINS", "*")
     HOST: str = os.environ.get("HOST", "0.0.0.0")
-    PORT: int = int(os.environ.get("PORT", "5000"))
+    PORT: int = int(os.environ.get("PORT", "5001"))
     DEBUG: bool = os.environ.get("FLASK_DEBUG", "0") == "1"

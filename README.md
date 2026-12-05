@@ -146,7 +146,7 @@ cd backend
 python app.py
 ```
 
-The server starts on `http://0.0.0.0:5000` (reachable locally at `http://127.0.0.1:5000`).
+The server starts on `http://0.0.0.0:5001` (reachable locally at `http://127.0.0.1:5001`, avoiding macOS AirPlay Receiver on port 5000).
 
 ### C. Run the Flutter Mobile Application
 
@@ -158,8 +158,8 @@ flutter pub get
 flutter run
 ```
 
-- **Android Emulator:** Connects to `http://10.0.2.2:5000` by default.
-- **Physical Android Phone:** Tap the Server Settings icon on the Login or Profile screen and set `http://<YOUR_MAC_LAN_IP>:5000` (both devices on the same Wi-Fi network).
+- **Android Emulator:** Connects to `http://10.0.2.2:5001` by default.
+- **Physical Android Phone:** Tap the Server Settings icon on the Login or Profile screen and set `http://<YOUR_MAC_LAN_IP>:5001` (both devices on the same Wi-Fi network).
 
 ---
 

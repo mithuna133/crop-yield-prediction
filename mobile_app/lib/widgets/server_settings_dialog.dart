@@ -22,7 +22,7 @@ Future<void> showServerSettingsDialog(BuildContext context) async {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const Text(
-                    'Use http://10.0.2.2:5000 for Android Emulator, or http://<Mac-LAN-IP>:5000 for a physical Android device on the same Wi-Fi.',
+                    'Use http://10.0.2.2:5001 for Android Emulator, or http://<Mac-LAN-IP>:5001 for a physical Android device on the same Wi-Fi.',
                     style: TextStyle(fontSize: 12.5, color: AppTheme.textMuted),
                   ),
                   const SizedBox(height: 12),
@@ -30,7 +30,7 @@ Future<void> showServerSettingsDialog(BuildContext context) async {
                     controller: controller,
                     decoration: const InputDecoration(
                       labelText: 'Flask API Base URL',
-                      hintText: 'http://10.0.2.2:5000',
+                      hintText: 'http://10.0.2.2:5001',
                     ),
                   ),
                   const SizedBox(height: 10),
@@ -40,13 +40,13 @@ Future<void> showServerSettingsDialog(BuildContext context) async {
                       ActionChip(
                         label: const Text('Android Emulator'),
                         onPressed: () {
-                          controller.text = 'http://10.0.2.2:5000';
+                          controller.text = 'http://10.0.2.2:5001';
                         },
                       ),
                       ActionChip(
                         label: const Text('Localhost'),
                         onPressed: () {
-                          controller.text = 'http://127.0.0.1:5000';
+                          controller.text = 'http://127.0.0.1:5001';
                         },
                       ),
                     ],

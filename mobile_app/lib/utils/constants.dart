@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 
 class AppConstants {
-  /// Default API base URL for Android Emulator (maps to host machine's 127.0.0.1:5000).
+  /// Default API base URL for Android Emulator (maps to host machine's 127.0.0.1:5001).
   /// Users on physical devices can update this in the app's Server Settings to their Mac's LAN IP.
   static const String defaultBaseUrl = String.fromEnvironment(
     'API_BASE_URL',
-    defaultValue: 'http://10.0.2.2:5000',
+    defaultValue: 'http://10.0.2.2:5001',
   );
 
   static const double acresToHectares = 0.404686;
